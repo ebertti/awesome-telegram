@@ -65,6 +65,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@Cashgamebot](https://telegram.me/Cashgamebot) – First ever online casino in telegram bot.
 * [Catallaxy Telegram Bot](https://t.me/catallaxy_bot) – Telegram marketplace for digital goods on the TON blockchain.
 * [CazaSpamBot](https://github.com/yonaesp/CazaSpamBot-Telegram) – Open-source, self-hosted anti-spam bot for groups with OCR and author-profile checks, in English and Spanish.
+* [@chainless_ai](https://t.me/chainless_ai) – AI chat bot and Mini App with uncensored open models (GLM 5.3, DeepSeek V4.1, Kimi K3.1 Pro) plus an OpenAI-compatible API for coding agents; 3 free messages, then $5 or 390 Stars per month ([website](https://chainless.one)).
 * [@comstatbot](https://telegram.me/comstatbot) – I gather chats stats, visualize them and help you to engage your community.
 * [@copyhypefamilybot](https://t.me/copyhypefamilybot) – Mini App to copy active Hyperliquid traders in one tap or trade solo, from a non-custodial wallet you control, with no exchange API keys.
 * [@CountdownDaysBot](https://t.me/CountdownDaysBot?start=awesome) – A countdown message that updates itself automatically, right inside the group.
