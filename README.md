@@ -484,6 +484,7 @@ _waiting_
 * [Kubernative](https://t.me/kubernative) – News, tools, and articles about Kubernetes and other cloud native projects for DevOps & SRE engineers.
 * [linuxgram](https://telegram.me/linuxgram) – News and information from linux world.
 * [Opensource Findings](https://t.me/opensource_findings) – Links and concise reviews on open-source tools, news, and talks about language-design, trends and fundamentals.
+* [Python + AI Channel](https://t.me/pythontrendingweekly) – A Chinese-language channel curating Python and AI articles, open-source projects, tools, podcasts and trending topics.
 * [Raycast New Extensions](https://t.me/raycast_new_extensions) – Automated feed with recently added extensions from the Raycast Store
 * [salvadordali1](https://telegram.me/salvadordali1) – Great artists, Great works daily update.
 * [sgexpo](https://telegram.me/sgexpo) – Daily update of Singapore expo events.
@@ -491,7 +492,6 @@ _waiting_
 * [The Devs](https://t.me/thedevs) – The Devs community on Telegram.
 * [travelpics](https://telegram.me/travelpics) – Best photos from all over the world.
 * [WorldChannels](https://telegram.me/WorldChannels) – World catalog of Telegram Channels and Bots.
-* [Python + AI Channel](https://t.me/pythontrendingweekly) – A Chinese-language channel curating Python and AI articles, open-source projects, tools, podcasts and trending topics.
 
 ## Bot Stores
 
