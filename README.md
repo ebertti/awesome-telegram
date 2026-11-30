@@ -198,6 +198,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@TSocialAppBot](https://t.me/TSocialAppBot) – TikTok-style social Mini App for Telegram: short clips, trending creators, AI chat characters.
 * [@TvHub_Bot](https://t.me/TvHub_Bot) – Executes crypto trading signals that you forward from Telegram channels on the exchange accounts you connect in [TV-Hub](https://www.tv-hub.org/).
 * [@TyzenhausBot](https://t.me/TyzenhausBot) – shared expenses tracking bot.
+* [@unchain_uncensored_ai_bot](https://t.me/unchain_uncensored_ai_bot) – Unchain, a Russian-language AI chat bot with image generation, photo editing and web search, plus an OpenAI-compatible API for coding agents ([website](https://unchain-ai.com)).
 * [@Unlock2Link_bot](https://t.me/Unlock2Link_bot) – is a bot to shorten links and set up challenges like subscribe or follow social media accounts to unlock the link
 * [@userid_checkbot](https://t.me/userid_checkbot) – Instantly find your Telegram User ID, Chat ID, or Channel ID. Also available at [telegramuserid.com](https://telegramuserid.com).
 * [@vacato_bot](https://t.me/vacato_bot) – RDAP domain watchlist that alerts when a taken name looks available ([Vacato](https://vacato.io)). Free: 10 domains.
