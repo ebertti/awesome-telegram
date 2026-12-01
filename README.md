@@ -163,6 +163,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@SaveContent_resRoBot](https://t.me/SaveContent_resRoBot) – Saves posts and stories from channels that restrict saving, and keeps deleted, edited and view-once messages through Chat Automation.
 * [SaveMateKSA](https://t.me/savemateksabot) – Arabic shopping assistant that searches Amazon and AliExpress by product name or link and compares relevant offers.
 * [@scoutr_ai_bot](https://t.me/scoutr_ai_bot) – Real-time apartment listing alerts in Israel from Yad2, Madlan, and Facebook groups. Free.
+* [@seekabot_bot](https://t.me/seekabot_bot) – Inline search for the tg.bot directory in any chat: type `@seekabot_bot` and a keyword to find human-reviewed bots with their permissions, price and risk, in 14 languages.
 * [@selfmailbot](https://t.me/selfmailbot) — Forwards all messages to your inbox. For GTD geeks.
 * [@seotoolsbest_bot](https://t.me/seotoolsbest_bot?start=src-awesome) – Curated directory of 180+ SEO and webmaster tools in 21 categories (keywords, rank tracking, site audit, links, indexing) with search and a Mini App.
 * [Shopping List](https://t.me/SmartShoppingListBot) – AI-powered Telegram bot for shopping lists where users can add items by text or voice in free form, closed-source, supports 10 languages.
@@ -531,6 +532,7 @@ _waiting_
 * [Telegram Bot List](https://botlist.net/bots/telegram)
 * [Telegram Bot Store](https://storebot.me)
 * [Telegram Bot Store (StoreOfBot)](https://telegram.me/StoreOfBot)
+* [tg.bot](https://tg.bot/) – Human-reviewed directory of 540+ Telegram bots in 14 languages; each listing shows permissions, price and a risk level, and rankings are never sold.
 * [tgdev.io](https://tgdev.io/) – List of boots
 
 ## Telegram Directory
