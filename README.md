@@ -202,7 +202,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@userid_checkbot](https://t.me/userid_checkbot) – Instantly find your Telegram User ID, Chat ID, or Channel ID. Also available at [telegramuserid.com](https://telegramuserid.com).
 * [@vacato_bot](https://t.me/vacato_bot) – RDAP domain watchlist that alerts when a taken name looks available ([Vacato](https://vacato.io)). Free: 10 domains.
 * [@vid_download_robot](https://t.me/vid_download_robot) – Download videos from YouTube, VK Video, Instagram, TikTok, Likee, and 1,800+ platforms completely free of charge.
-* [@vidhubx_bot](https://t.me/vidhubx_bot?start=src_gh_ebertti) – Free video downloader: send a link from YouTube, TikTok, Instagram, X or 1000+ other sites and get the video (or just the audio) back. 12 languages, also works in group chats.
+* [@vidhubx_bot](https://t.me/vidhubx_bot?start=src_gh_ebertti) – Video downloader that sends back the video or just the audio from links on YouTube, TikTok, Instagram, X and other sites.
 * [@voice_translator_bot](https://t.me/voice_translator_bot) – bot for translating voice messages into other languages (speech-to-speech).
 * [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) bot that turns voice messages and audio files into text, in private chats and in groups.
 * [@w3radar_bot](https://t.me/w3radar_bot) – Free valuation of any Telegram gift or username from public Fragment data, with floor-price alerts.
