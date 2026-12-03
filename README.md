@@ -508,6 +508,7 @@ _waiting_
 * [Code Stars](https://t.me/code_stars) – Code Stars highlights the most popular GitHub repos from the last hour, helping you discover innovative projects early.
 * [Coding at Night](https://t.me/codingatnight) – Daily news, articles & tools pertaining to programming and technology.
 * [Daily Crypto & Web3 News](https://t.me/CryptoWeb3NewsDaily) – Daily digest of crypto, Web3 and DeFi news: BTC, ETH, altcoins, ETF flows, regulation and market analysis.
+* [Dissonance.fi](https://t.me/dissonance_fi) – Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth.
 * [Elixir Formula](https://t.me/elixir_formula) – Telegram channel for elixir developers and other people who interested in Elixir-lang.
 * [Engineer Addict](https://t.me/EngineerAddict) – Channel for those who interested in electronics and engineering.
 * [geeksChannel](https://telegram.me/geeksChannel) – Join the telegram Army.
