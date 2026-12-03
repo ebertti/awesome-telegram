@@ -425,6 +425,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [TeleCrow](https://telecrow.com) – No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery.
  * [Telegram Ads MCP](https://github.com/furkankoykiran/telegram-ads-mcp) – Open-source MCP server for the official Telegram Ads API: manage accounts, ads, budgets, stats, audiences, pixels and targeting from AI agents, with read-only defaults and confirmation gates.
  * [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) – Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics.
+ * [Telegram Premium Price Widget](https://github.com/alanimanwe/telegram-premium-price-widget) – Embeddable widget that shows today's Telegram Premium and Stars prices in Iranian toman for websites and blogs.
  * [Telegram-Archive](https://github.com/GeiserX/Telegram-Archive) – Self-hosted backup of a Telegram account's chats and media that keeps edits and deleted messages, with a local web viewer to read and search them.
  * [Telegram-Archive MCP](https://github.com/GeiserX/telegram-archive-mcp) – MCP server that lets LLMs search messages, browse chats and read archived Telegram history from a Telegram-Archive instance.
  * [telegram-channel-stats](https://github.com/Pinlyx/telegram-channel-stats) – Command-line tool and Python library that reports subscribers, views, reach and posting frequency for any public Telegram channel, with no API key or login.
