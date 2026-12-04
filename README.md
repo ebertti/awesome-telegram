@@ -408,6 +408,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [AdminHub](https://adminhub.tools) – No-code platform that turns a Telegram channel into a business: Mini App storefront, paid subscriptions, courses and AI customer support.
  * [Adsun](https://adsun.io) – Ad network for Telegram Mini Apps, bots and channels: rewarded, interstitial and task ads with a JavaScript SDK and USDT payouts ([examples](https://github.com/Adsuner/adsun-telegram-sdk)).
  * [AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/) – Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login.
+ * [ALinkgram](https://alinkgram.com) – Unofficial, closed-source third-party Telegram client for iPhone with two-level Saved Messages folders, NAS storage over WebDAV or SMB, and group spam filtering.
  * [Apps Father](https://apps-father.com) – AI no-code builder that turns a plain-text description into a full Telegram Mini App with built-in Telegram Stars and TON payments.
  * [BanOnExit](https://github.com/BotMaven/BanOnExit) – Automatically ban users who join and leave your Telegram groups or channels within a configurable time frame
  * [Claude Telegram Supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) – Drop-in upgrade for the official Claude Code Telegram plugin that adds voice transcription and replies, message history and memory, live tool progress, and a self-restarting daemon.
@@ -435,6 +436,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Telebrief](https://github.com/belaytzev/Telebrief) – Self-hosted daily AI digests of your Telegram channels and groups delivered by your own bot, with OpenAI, Anthropic or local Ollama and an MCP endpoint for AI agents.
  * [TeleCrow](https://telecrow.com) – No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery.
  * [Telegram Ads MCP](https://github.com/furkankoykiran/telegram-ads-mcp) – Open-source MCP server for the official Telegram Ads API: manage accounts, ads, budgets, stats, audiences, pixels and targeting from AI agents, with read-only defaults and confirmation gates.
+ * [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) – Apify actor that exports posts, views, reactions and media from public Telegram channels to JSON without a Telegram account, using the public t.me/s/ preview.
  * [Telegram Chat ID Finder](https://www.fwrdsms.com/tools/telegram-chat-id) – Free browser page that lists the chats that messaged your bot, with each chat ID, by calling getUpdates straight from your browser.
  * [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) – Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics.
  * [Telegram Premium Price Widget](https://github.com/alanimanwe/telegram-premium-price-widget) – Embeddable widget that shows today's Telegram Premium and Stars prices in Iranian toman for websites and blogs.
