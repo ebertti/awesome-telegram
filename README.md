@@ -294,6 +294,8 @@ Challenge your friends in MULTIPLAYER mode!
 * [Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui) – Agent skill for Claude Code, Codex, Cursor and other coding agents that designs bot messages, keyboards, buttons, navigation and streaming AI replies, updated with every new Bot API release.
 * [telegym](https://github.com/kolomiichenko/telegym) – Load-test any Telegram bot with a drop-in Bot API mock and k6 virtual users.
 
+* [Kortix Telegram AI Agent Starter](https://github.com/Kortix-seo/telegram-ai-agent-starter) – Open-source starter for a Telegram AI agent that does company work: the Kortix project manifest, the agent prompt, the approval rules it loads, and a token check to run before anything else.
+
 ### Bot Libs
 
 #### Python
