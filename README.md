@@ -53,6 +53,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@AsyncStandupBot](https://t.me/AsyncStandupBot?start=awesome) – Async daily standup: the bot DMs 3 questions, then posts one compiled report to the group.
 * [Aura](https://t.me/you_aura_bot?start=src_github) – Random 1-on-1 video chat with people worldwide, right inside Telegram: swipe to match, filter by language, and play mini-games.
 * [@autoinvoicerobot](https://t.me/autoinvoicerobot?start=aw_ebertti) – Generate PDF invoices, acts of completed work and USDT/USDC payment invoices with QR code (RU/EN).
+* [@AviSniperRuBot](https://t.me/AviSniperRuBot?start=awesome) – Russian electronics deal-monitoring bot for Avito (iPhone, MacBook, RTX, PS5) with pawnbroker/scam filtering, net profit after 7% fees, and 1-lot-to-1-buyer queuing. [Website](https://avisniper.ru/).
 * [@AwakariBit](https://t.me/AwakariBot) – [Open Source](https://github.com/awakari/bot-telegram) bot for reading the real-time search results from various sources.
 * [@BaliAfishaBot](https://t.me/BaliAfishaBot) – Free Bali events guide in English and Russian: filter by area, date and topic, get reminders and subscribe to a calendar (.ics).
 * [@base64hubbot](https://t.me/base64hubbot) – Encodes and decodes Base64 in private chats, in groups and inline, including files, URL-safe Base64 and data URIs.
@@ -523,6 +524,7 @@ _waiting_
 ### Unofficial
 * [A-Znk's trajectory](https://t.me/A_Zn_k) – Chinese-first research notes on AI safety, LLM/agent engineering, and open-source tools.
 * [Agile Methods](https://t.me/agilemethods) – Books, blog posts, conferences and much more about agile methods.
+* [AviSniper Live](https://t.me/avisniper_live) – Live feed of verified below-market secondary-market electronics deals in Russian with calculated margin after marketplace fees.
 * [bash.im](https://t.me/bash_im) – Everyday quotes from formerly bash.org site
 * [Cateinum](https://t.me/cateinum) – Relaxation channel, fresh cat picture every hour (at exactly XX:00).
 * [CatOps](https://t.me/catops) – News and notes about DevOps, SRE, and more.
