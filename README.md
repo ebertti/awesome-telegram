@@ -417,6 +417,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [FinchGram](https://www.finchgram.com) – [Open Source](https://github.com/FinchGram/FinchGram) Unofficial open-source Telegram client for macOS, written in Rust with a Slint UI, that also exposes an MCP stdio server via `finchgram mcp`.
  * [FlowCastle SDK](https://github.com/FlowCastle/flowcastle-sdk) – MIT middleware for grammY, Telegraf, aiogram and python-telegram-bot that adds a contact CRM, live chat, broadcasts, and conversion analytics to an existing bot.
  * [Formgong](https://formgong.com/en/integrations/telegram/) – Form backend that sends website contact form submissions to a Telegram chat or group, so the bot token never sits in the page code.
+ * [GramClaw](https://gramclaw.com) – Telegram outreach CRM that connects your own Telegram accounts to a shared inbox, sales pipeline, and throttled follow-up campaigns.
  * [Guidegram](https://github.com/guidegram/guidegram) – High-capacity multi-account Telegram desktop client (100+ isolated profiles with proxies), featuring Ghost Mode, anti-delete audit shield, user presence tracking, group analytics, and a built-in MCP server for AI coding agents.
  * [Jellyfin Telegram Channel Sync](https://github.com/GeiserX/jellyfin-telegram-channel-sync) – Syncs Jellyfin user access with Telegram channel membership.
  * [LinkDownloaderBotForGroups](https://github.com/Avazbek22/LinkDownloaderBotForGroups) – Self-hosted bot that turns supported video links into native Telegram posts for content that users are authorized to download and share.
