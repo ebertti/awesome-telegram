@@ -558,6 +558,7 @@ _waiting_
 * [Telegram Bot List](https://botlist.net/bots/telegram)
 * [Telegram Bot Store](https://storebot.me)
 * [Telegram Bot Store (StoreOfBot)](https://telegram.me/StoreOfBot)
+* [tg.bot](https://tg.bot/) – Human-reviewed directory of Telegram bots with permissions, price and risk level for each listing.
 * [tgdev.io](https://tgdev.io/) – List of boots
 
 ## Telegram Directory
