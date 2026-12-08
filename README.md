@@ -291,6 +291,7 @@ Challenge your friends in MULTIPLAYER mode!
 ### Bot Development
 
 * [@BotFather](https://telegram.me/botfather) – Official bot to create new bot accounts and manage your existing bots.
+* [BotFeather](https://t.me/Shoporbbot) – Telegram bot maker that deploys your bot to your own free Cloudflare account (no token sharing), with a no-code Mini App editor and Stars shop add-on.
 * [@botoid](https://t.me/botoid) – Telegram Developers chat (ru).
 * [@BotSupport](https://telegram.me/botsupport) – Official bot for platform support.
 * [FlowCastle](https://flowcastle.ai) – Visual flow builder for creating and managing Telegram bots, with an MCP server for AI agents.
