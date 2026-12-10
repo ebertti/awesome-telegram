@@ -488,6 +488,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Handles API](https://handlesapi.com/telegram-api) – REST API that returns public Telegram channel and group data as JSON, including subscriber counts, views and reach, alongside eight other social platforms.
  * [LurkAPI](https://lurkapi.com/docs/telegram) – REST API and MCP server that returns a public Telegram channel's profile, latest posts or a single post as JSON, with exact subscriber counts, views, media and reactions, without a Telegram account.
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
+ * [write-like-me](https://github.com/schmidtjanphilipp96-lang/write-like-me) – Open-source Claude Code plugin that learns how you text from your own Telegram or WhatsApp chat export and drafts messages in your voice, with a blind test against your real replies.
 
 ## Skills
 
