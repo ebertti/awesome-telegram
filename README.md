@@ -572,6 +572,7 @@ _waiting_
 * [TDirectory](https://tdirectory.me/) – Search popular Telegram Channels, Groups and Bots
 * [Teleboard](https://telegram.exposed) – Directory of active public groups by topic and language, ranked by measured activity; silent groups are retired.
 * [Telegram Grupos](https://www.telegram-grupos.com/) – Brazilian directory of verified Telegram groups, channels and bots, organized by category and city (PT/EN/ES).
+* [TelegramRadar](https://www.telegramradar.com/en) – Multilingual directory of 22,000+ Telegram channels and groups and 2,600+ bots, with categories and rankings in 11 languages.
 * [TG Hub](https://tghub.group/) – Directory of verified Telegram groups, channels and bots with live member stats and an official listing bot.
 * [TG Market](https://tgmarket.io/) – Search engine and database of 3.7M+ public Telegram channels with metrics, growth, ad history and post search, plus exports, a REST API and a hosted MCP server.
 * [TG Mini Games](https://tgminigames.com/en) – Catalog of Telegram mini games and bots by genre, with a short review of each.
