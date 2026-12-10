@@ -195,6 +195,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) – Self-hosted bot on Cloudflare Workers that checks a Solana or EVM token for honeypot flags, taxes, owner powers, holder concentration and liquidity lock before you buy, and can then watch it and alert the chat if the liquidity is pulled.
 * [@tempmail_hub_bot](https://t.me/tempmail_hub_bot) – Temporary email inside Telegram: create a disposable address and get emails and confirmation codes right in the chat, no sign-up, inbox lives up to 7 days.
 * [@TermiGram_Robot](https://t.me/TermiGram_Robot) – SSH terminal and SFTP file manager in a Telegram Mini App for externally reachable servers, with a permanent free tier.
+* [@tetriappbot](https://t.me/tetriappbot) – Log multi-currency expenses and income by text or voice directly to [Tetri](https://tetri.app) (Web and iPhone), with budgets, bank statement imports, and net worth forecasts.
 * [@TheCabalBuyBot](https://t.me/TheCabalBuyBot) – Tracks token calls in crypto groups with buy alerts, call cards and public caller hit rates on [The Cabal](https://thecabal.app).
 * [@TheZeusBuybot](https://t.me/TheZeusBuybot) – Crypto buy alerts for token groups that name each buyer, with a live trending channel.
 * [@TickMyPriceBot](https://t.me/TickMyPriceBot?start=awesome) – Crypto price alerts: set a coin and a target level, and get pinged when the market crosses it, plus live prices and charts. Free tier, one-time 150 Stars Pro upgrade, Mini App included.
