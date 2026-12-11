@@ -287,6 +287,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@TruthDareFriendsBot](https://t.me/TruthDareFriendsBot) – Truth or Dare for your own group chat, with each truth or dare sent to the chosen player by private message.
 * [@unobot](https://telegram.me/unobot) – UNO Bot.
 * [@Whoknowsmebestbot](https://t.me/Whoknowsmebestbot?start=src_github) – Who Knows Me Best: create a quiz about yourself and find out which friends and family know you best, in 10 languages.
+* [Farm Clicker (@clicker_farm_bot)](https://t.me/clicker_farm_bot?startapp=c_github) – Free idle farming Mini App game: grow crops, build up a farm city and climb ranks with friends, in 30 languages.
 
 ### Bot Development
 
