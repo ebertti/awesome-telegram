@@ -418,6 +418,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [FlowCastle SDK](https://github.com/FlowCastle/flowcastle-sdk) – MIT middleware for grammY, Telegraf, aiogram and python-telegram-bot that adds a contact CRM, live chat, broadcasts, and conversion analytics to an existing bot.
  * [Formgong](https://formgong.com/en/integrations/telegram/) – Form backend that sends website contact form submissions to a Telegram chat or group, so the bot token never sits in the page code.
  * [Guidegram](https://github.com/guidegram/guidegram) – High-capacity multi-account Telegram desktop client (100+ isolated profiles with proxies), featuring Ghost Mode, anti-delete audit shield, user presence tracking, group analytics, and a built-in MCP server for AI coding agents.
+ * [Hortay](https://play.google.com/store/apps/details?id=dev.lyo.hortay) – [Open Source](https://github.com/LyoSU/hortay-android) Android app that shows every Telegram channel you follow in one feed and can read public channels without an account.
  * [Jellyfin Telegram Channel Sync](https://github.com/GeiserX/jellyfin-telegram-channel-sync) – Syncs Jellyfin user access with Telegram channel membership.
  * [LinkDownloaderBotForGroups](https://github.com/Avazbek22/LinkDownloaderBotForGroups) – Self-hosted bot that turns supported video links into native Telegram posts for content that users are authorized to download and share.
  * [Maltego Telegram](https://github.com/vognik/maltego-telegram) – Rich Set of Entities & Transforms for OSINT on Telegram with Maltego
