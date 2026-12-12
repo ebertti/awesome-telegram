@@ -463,6 +463,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [telegram-mcp-kit](https://github.com/tonydzi/telegram-mcp-kit) – Setup kit that connects Claude Code, Codex or any MCP client to your own Telegram account via chigwell/telegram-mcp.
  * [telegram-media-downloader](https://github.com/botnick/telegram-media-downloader) – Self-hosted web dashboard (one Go binary or Docker image) that downloads and backs up media from the channels, groups and chats your own account can read.
  * [telegram-miniapp-audit](https://github.com/MBotirjonDev/telegram-miniapp-audit) – Open-source security scanner and AI agent skill for bots and Mini Apps: initData validation, bot token leaks, webhook secrets and Stars payments.
+ * [telegram-multi-agent-relay](https://github.com/quietframelab/telegram-multi-agent-relay) – Self-hosted Python relay (MIT) for group chats where people and AI bots talk, with an owner allowlist, loop limits, a request queue that executes nothing on its own, and an audit log.
  * [telegram-owl](https://github.com/beeyev/telegram-owl) – Send messages and files to Telegram chats and channels, directly from terminal. Lightweight tool written in Go.
  * [telegram-send](https://github.com/rahiel/telegram-send) – Send messages and files over Telegram from the command-line.
  * [Telegram-Stremio](https://github.com/weebzone/Telegram-Stremio) – Self-hosted server that indexes the videos in your own Telegram channels and streams them as a multi-user Stremio and Nuvio addon, with a web panel, catalogs and per-user tokens.
