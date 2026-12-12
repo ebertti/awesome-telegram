@@ -309,6 +309,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [AIOGram](https://github.com/aiogram/aiogram) – A pretty simple and fully asynchronous framework for Telegram Bot API.
  * [aiogram-stars](https://github.com/sinnercode228/aiogram-stars) – Telegram Stars payments for aiogram 3: signed invoice payloads, one on_paid call per payment and a refund queue that retries refundStarPayment.
  * [Anystat](https://github.com/ivan-nechaev/anystat-python) – Privacy-first analytics SDK for aiogram 3 bots: auto-tracking, custom events and /start deep-link attribution.
+ * [Boostly Python SDK](https://github.com/boostly-official/boostly-python) – Sync and async Python SDK for Telegram bot monetization, advertising tasks and webhooks.
  * [django-telegram-bot](https://github.com/jlmadurga/django-telegram-bot) – Django app to write Telegram bots. Just define commands and how to handle them.
  * [ErisPulse](https://github.com/ErisPulse/ErisPulse) – Async-first Python bot framework with Telegram support, unified adapter interface, and plugin system; also supports multiple other platforms.
  * [Folds](https://github.com/tm-a-t/folds) – An elegant and scalable framework for bots.
@@ -325,7 +326,6 @@ Challenge your friends in MULTIPLAYER mode!
  * [telepot](https://github.com/nickoala/telepot) – Python framework for Telegram Bot API
  * [telethon](https://github.com/LonamiWebs/Telethon) – Pure Python 3 MTProto API Telegram client library, for bots too!
  * [tgbot](https://github.com/PaulSonOfLars/tgbot) – Modular telegram group management bot
- * [Boostly Python SDK](https://github.com/boostly-official/boostly-python) – Sync and async Python SDK for Telegram bot monetization, advertising tasks and webhooks.
 
 #### Javascript/Typescript/Node
  * [GramIO](https://github.com/gramiojs/gramio) – Powerful, extensible and really type-safe Telegram Bot API framework
