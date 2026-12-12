@@ -505,6 +505,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [OneTag](https://github.com/fengyiqicoder/onetag) – Open-source bot that lets people in a Telegram group or a Discord or Slack channel ask questions and get answers from a Claude Code session running on the owner's machine.
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
  * [Tivrin Job Alerts Bot](https://github.com/Tivrin/tivrin-job-alerts-bot) – Open-source, zero-dependency bot for Telegram, Discord, Slack, and webhooks that posts direct-employer job alerts from public RSS/JSON feeds and Streamable HTTP MCP.
+ * [write-like-me](https://github.com/schmidtjanphilipp96-lang/write-like-me) – Open-source Claude Code plugin that learns how you text from your own Telegram or WhatsApp chat export and drafts messages in your voice, with a blind test against your real replies.
 
 ## Skills
 
@@ -591,6 +592,7 @@ _waiting_
 * [Teleboard](https://telegram.exposed) – Directory of active public groups by topic and language, ranked by measured activity; silent groups are retired.
 * [Telegram Grupos](https://www.telegram-grupos.com/) – Brazilian directory of verified Telegram groups, channels and bots, organized by category and city (PT/EN/ES).
 * [TelegramRadar](https://www.telegramradar.com/en) – Multilingual directory of 22,000+ Telegram channels and groups and 2,600+ bots, with categories and rankings in 11 languages.
+* [Telemoon](https://telemoon.app/) – Telegram channel statistics with subscriber history, views per post, mentions and a bot catalog.
 * [TG Hub](https://tghub.group/) – Directory of verified Telegram groups, channels and bots with live member stats and an official listing bot.
 * [TG Market](https://tgmarket.io/) – Search engine and database of 3.7M+ public Telegram channels with metrics, growth, ad history and post search, plus exports, a REST API and a hosted MCP server.
 * [TG Mini Games](https://tgminigames.com/en) – Catalog of Telegram mini games and bots by genre, with a short review of each.
