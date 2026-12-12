@@ -440,6 +440,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Telegram Chat ID Finder](https://www.fwrdsms.com/tools/telegram-chat-id) – Free browser page that lists the chats that messaged your bot, with each chat ID, by calling getUpdates straight from your browser.
  * [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) – Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics.
  * [Telegram Premium Price Widget](https://github.com/alanimanwe/telegram-premium-price-widget) – Embeddable widget that shows today's Telegram Premium and Stars prices in Iranian toman for websites and blogs.
+ * [Telegram Quick Search](https://github.com/tg-search-labs/telegram-quick-search) – Open-source Chromium extension and userscript that turns selected text on any webpage into an instant Telegram search deep link.
  * [Telegram-Archive](https://github.com/GeiserX/Telegram-Archive) – Self-hosted backup of a Telegram account's chats and media that keeps edits and deleted messages, with a local web viewer to read and search them.
  * [Telegram-Archive MCP](https://github.com/GeiserX/telegram-archive-mcp) – MCP server that lets LLMs search messages, browse chats and read archived Telegram history from a Telegram-Archive instance.
  * [telegram-channel-stats](https://github.com/Pinlyx/telegram-channel-stats) – Command-line tool and Python library that reports subscribers, views, reach and posting frequency for any public Telegram channel, with no API key or login.
