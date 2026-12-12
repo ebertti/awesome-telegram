@@ -312,6 +312,8 @@ Challenge your friends in MULTIPLAYER mode!
 * [telegym](https://github.com/kolomiichenko/telegym) – Load-test any Telegram bot with a drop-in Bot API mock and k6 virtual users.
 * [TgPay Crypto Paid Channel Bot](https://github.com/tgpaycrypto/merchant-api/tree/main/examples/telegram-bot) – Open-source aiogram 3 example that sells access to a private channel for crypto through the TgPay Crypto Merchant API, with signed webhooks and a testnet demo.
 
+* [Kortix Telegram AI Agent Starter](https://github.com/Kortix-seo/telegram-ai-agent-starter) – Open-source starter for a Telegram AI agent that does company work: the Kortix project manifest, the agent prompt, the approval rules it loads, and a token check to run before anything else.
+
 ### Bot Libs
 
 #### Python
