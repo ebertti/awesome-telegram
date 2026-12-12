@@ -541,6 +541,7 @@ _waiting_
 ### Unofficial
 * [A-Znk's trajectory](https://t.me/A_Zn_k) – Chinese-first research notes on AI safety, LLM/agent engineering, and open-source tools.
 * [Agile Methods](https://t.me/agilemethods) – Books, blog posts, conferences and much more about agile methods.
+* [向上生长｜AI实干笔记](https://t.me/AIShengzhang) – Chinese-language channel with daily AI news, prompts and tools.
 * [bash.im](https://t.me/bash_im) – Everyday quotes from formerly bash.org site
 * [Cateinum](https://t.me/cateinum) – Relaxation channel, fresh cat picture every hour (at exactly XX:00).
 * [CatOps](https://t.me/catops) – News and notes about DevOps, SRE, and more.
