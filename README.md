@@ -441,6 +441,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Quill](https://github.com/shinycake/quill) – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
  * [rtg](https://github.com/bercly0b/rtg) – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
+ * [SieveGuard](https://github.com/incidere/sieveguard) – Open-source pure-Zig Telegram anti-spam guard bot (distorted PNG captcha, CAS banlist, Channel_Bot killer, GitHub URL whitelist) and extortion-free public group search with Lean 4 verified invariants.
  * [Summarix](https://github.com/AndreySukhanov/summarix-telegram) – Self-hosted bot that reads the channels you follow and sends one daily AI digest with links to every post.
  * [SVG to TGS](https://svgtotgs.com) – Browser-based SVG animation editor and TGS exporter for Telegram animated stickers and custom emoji.
  * [TeleBotBuilder](https://telebotbuilder.com) – No-code visual builder for Telegram bots on web and Android, with an AI builder, templates, broadcasts, live chat and Telegram Stars payments.
