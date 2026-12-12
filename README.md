@@ -491,6 +491,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
+ * [GiftSniper API](https://giftsniper.com/api/telegram-gifts-api?lang=en) – Paid API for Telegram gift market data: floors, listings, offers and sales history from Portals, MRKT, the Telegram market, Fragment and Getgems, with a Python client and an MCP server.
 
 ## Multi-platform Tools
 
