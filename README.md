@@ -325,6 +325,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [telepot](https://github.com/nickoala/telepot) – Python framework for Telegram Bot API
  * [telethon](https://github.com/LonamiWebs/Telethon) – Pure Python 3 MTProto API Telegram client library, for bots too!
  * [tgbot](https://github.com/PaulSonOfLars/tgbot) – Modular telegram group management bot
+ * [Boostly Python SDK](https://github.com/boostly-official/boostly-python) – Sync and async Python SDK for Telegram bot monetization, advertising tasks and webhooks.
 
 #### Javascript/Typescript/Node
  * [GramIO](https://github.com/gramiojs/gramio) – Powerful, extensible and really type-safe Telegram Bot API framework
