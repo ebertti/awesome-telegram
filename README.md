@@ -505,6 +505,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [OneTag](https://github.com/fengyiqicoder/onetag) – Open-source bot that lets people in a Telegram group or a Discord or Slack channel ask questions and get answers from a Claude Code session running on the owner's machine.
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
  * [Tivrin Job Alerts Bot](https://github.com/Tivrin/tivrin-job-alerts-bot) – Open-source, zero-dependency bot for Telegram, Discord, Slack, and webhooks that posts direct-employer job alerts from public RSS/JSON feeds and Streamable HTTP MCP.
+ * [kwant](https://kwant.si) – Open-source, self-hosted team of AI bots in one Rust binary that you can chat with and approve risky steps from in Telegram.
 
 ## Skills
 
