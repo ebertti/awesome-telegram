@@ -257,6 +257,7 @@ In all inline bots, you need to enter @botname, type words and wait for response
 * [@myinstantsbot](https://telegram.me/myinstantsbot) – Search sounds in [Myinstants](https://www.myinstants.com/index/us/).
 * [@pic](https://telegram.me/pic) – Official Pictures from Yandex.
 * [@relevantxkcdbot](https://telegram.me/relevantxkcdbot) – Search XKCD comics.
+* [@seekabot_bot](https://t.me/seekabot_bot) – Inline search for the tg.bot directory of human-reviewed bots.
 * [@UtAZBot](https://telegram.me/UtAZBot) – Fast inline utility bot for calendar, worldwide timezones, translation, search and more, with twin [@AZTooBot](https://t.me/AZTooBot) as backup.
 * [@vid](https://telegram.me/vid) – Official YouTube videos.
 * [@vote](https://telegram.me/vote) – Official Pool generator on your conversation.
