@@ -277,6 +277,7 @@ In all inline bots, you need to enter @botname, type words and wait for response
 * [@CavegramBot](https://telegram.me/CavegramBot) – Turn your group chat into a drawing party with Telephone, Squiggle and Monster: everyone draws in private with the bot, and the bot unfolds all the results in the chat at the end.
 * [Couscous: Guess the Word (@play_couscous_bot)](https://t.me/play_couscous_bot?startapp=src_github_ebertti) – Ask yes-or-no questions until you can name the secret word a painted couscous is thinking of, with a new riddle of the day for everyone.
 * [@DailyScorefootbot](https://t.me/DailyScorefootbot/play?startapp=src_github) – Daily Score: guess the score of the big football match of the day and climb the leaderboard with your friends.
+* [Farm Clicker (@clicker_farm_bot)](https://t.me/clicker_farm_bot?startapp=c_github) – Free idle farming Mini App game: grow crops, build up a farm city and climb ranks with friends, in 30 languages.
 * [@gamebot](https://telegram.me/gamebot) – Official telegram bot for HTML5 gaming.
 * [@gamee](https://telegram.me/gamee) – Official telegram bot for HTML5 gaming of [Gamee](https://www.gamee.com/) platform.
 * [Games with Friends (@BoardingGames_bot)](https://t.me/BoardingGames_bot?start=src_catalog_ebertti) – Board and card games with friends or bots, plus solo puzzles including Sudoku and 2048.
