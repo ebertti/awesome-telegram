@@ -126,6 +126,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@JoinApproveProBot](https://t.me/JoinApproveProBot) – Approves join requests to your channel or group and sends each new member one welcome message.
 * [@joinhider_bot](https://t.me/joinhider_bot) – bot to delete messages about user has joined or left chat
 * [@JSONiceBot](https://t.me/JSONiceBot) – Interactively view Telegram message data as JSON and explore custom JSON files.
+* [@kabalmarketsbot](https://t.me/kabalmarketsbot?start=awesome) – Solana wallet tracker: paste any wallet and every launch, buy and sell it makes on pump.fun, PumpSwap and LaunchLab lands in the chat, live (20 wallets free). Paste a coin address to see which of 1,000 tracked wallets bought it; also answers coin addresses in groups.
 * [@kaczyn_bot](https://t.me/kaczyn_bot) – Universal media downloader: send a link from YouTube, TikTok, Instagram, X, VK, Facebook, Pinterest and 15+ other services, get the video, photo album or MP3 back — no watermarks, no sign-up.
 * [@KillerBgBot](https://t.me/KillerBgBot) – Background Removal Bot with Bulk Upload Support and No Loss of Quality.
 * [@LimzoRobot](https://t.me/LimzoRobot?start=awesome_telegram) – Free anti-spam and moderation bot for groups with newcomer captcha and link scanning, plus member stats and levels.
