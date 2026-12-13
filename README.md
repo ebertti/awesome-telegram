@@ -309,6 +309,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Papercraft Book](https://papercraft.tmat.me/book) – Learn to develop user-friendly, feature-rich, and stable bots.
 * [send21 Telegram Shop](https://github.com/send21io/send21-telegram-shop) – Open-source TypeScript shop bot with a cart, stock tracking and one crypto pay link per order.
 * [Telegram AI Bot Lite](https://github.com/nimaai1528/telegram-ai-bot-lite) – Zero-dependency Netlify Functions template for a Gemini AI chat bot with automatic Groq fallback, MIT.
+* [Telegram AI Bot RU/KZ Starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter) – Open-source aiogram 3 starter bot for AI chat with Russian and Kazakh UI.
 * [Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui) – Agent skill for Claude Code, Codex, Cursor and other coding agents that designs bot messages, keyboards, buttons, navigation and streaming AI replies, updated with every new Bot API release.
 * [Telegram Mini App Offerwall](https://github.com/moonetix/telegram-mini-app-offerwall) – Node.js Mini App server that validates initData, signs Moonetix offerwall links and credits coins from verified postbacks, with no npm dependencies.
 * [Telegram Stars Bot Boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) – Zero-dependency Cloudflare Workers + D1 template for a bot that sells subscriptions for Telegram Stars: invoices, pre-checkout checks, idempotent crediting and refunds.
