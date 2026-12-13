@@ -584,6 +584,7 @@ _waiting_
 * [Awesome DevOps Telegram](https://github.com/palark/awesome-devops-telegram) – A curated list of Telegram channels and groups dedicated to DevOps, SRE, and Platform Engineering in English.
 * [Awesome Telegram Bots CN](https://github.com/Armorys/awesome-telegram-bots-cn) – A curated list of Telegram bots for Chinese-speaking users, with an English edition.
 * [Awesome-grammY](https://github.com/grammyjs/awesome-grammY) – This is a curated list of projects that are using grammY.
+* [BaxiNav](https://telegram.baxi96688.dpdns.org) – Chinese Telegram directory with 9,500+ curated groups, channels and bots by category; search via the website or [@BaxiDaoHangBot](https://t.me/BaxiDaoHangBot), daily picks on [@BaxiNavChannel](https://t.me/BaxiNavChannel).
 * [CrossMeme](https://crossmeme.app/) – Comparison of Telegram memecoin trading bots by supported chains, fees and features.
 * [DirectoryTG](https://directorytg.com/) – Explore Premium Telegram Channels, Apps, Games, Bots, and Groups
 * [Gram News](https://gramnews.org/) – Telegram and TON news with a catalogue of channels, Mini Apps, emoji and sticker packs, collectible gifts and +888 numbers.
