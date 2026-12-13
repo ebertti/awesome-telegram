@@ -94,6 +94,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@EventRSVPProBot](https://t.me/EventRSVPProBot?start=awesome) – Group events with Going/Maybe/Can't buttons, live counts, and 1-hour reminders.
 * [@ExpenseBot](https://t.me/ExpenseBot) – [Open Source](https://github.com/n1try/telegram-expense-bot) - Bot for managing your daily financial expenses.
 * [Filaxy Herald](https://github.com/othmarodev/filaxy-herald) – [Open Source](https://github.com/othmarodev/filaxy-herald) build-in-public bot that turns your GitHub activity into short posts. It drafts an update about what you shipped and sends it to you on Telegram with ✅/❌ buttons; approved posts are published to X. Includes a safety guardrail that strips secrets before anything is shown. Self-hostable, MIT, Node.js.
+* [@fils_demo_bot](https://t.me/fils_demo_bot) – Demo of Fils, a self-hosted Claude Code agent for Telegram with a separate agent per topic and long-term memory.
 * [@FinanceNewsHebBot](https://t.me/FinanceNewsHebBot) – [Open Source](https://github.com/aviniazov7/hebrew-finance-news-bot) Bot that posts real-time financial and market news translated and summarized in Hebrew.
 * [First Officer Bot](https://t.me/first_officer_bot) - Aviation bot to access real-time weather (METAR, TAF, SIGMET, SIGWX), flight data, aviation calculations, VATSIM/IVAO network data, NOTAMs, and other pilot resources.
 * [@Fitnomobot](https://t.me/Fitnomobot) – Free food diary that goes past calories and macros: estimates 26 micronutrients, scans barcodes, and credits logged workouts back to the daily budget. Photo, voice note or text.
@@ -133,6 +134,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@m00dbot](https://t.me/m00dbot) – [Open Source](https://github.com/dizballanze/m00dbot) bot for self-testing of anxiety and depression.
 * [Manolo Bot](https://github.com/cccaballero/manolo_bot) – Self-hosted Telegram AI chat bot and Python library with an LLM agent loop, MCP tools, RAG and support for OpenAI, Gemini or local models.
 * [Media Downloader Bot](https://github.com/Mazonia/media-downloader-bot) – Self-hosted Telegram bot for downloading user-authorized social media videos and audio with an intelligent 100MB pre-download size guard.
+* [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=awesome) – Downloads TikTok and Instagram videos by link with hidden metadata removed and a short report of what was removed, free, files up to 50 MB.
 * [@MiddlemanBot](https://t.me/MiddlemanBot) – [Open Source](https://github.com/n1try/telegram-middleman-bot) - Message broker bot to translate HTTP calls into Telegram messages.
 * [@mitupbot](https://t.me/mitupbot?start=src_awesome) – [Open Source](https://gitlab.com/meetupbot/mitup-telegram-bot) bot to organize events and meetups in your groups with RSVPs and timezone-aware reminders, without joining the chat.
 * [MoniPayBot](https://t.me/monipaybot) – Gasless stablecoin payments, tipping, and gated access subscription management on Telegram. Send USDC, USDT, or USDT0 to any @username across Base, BSC, Celo, Ink, and Solana. Non-custodial.
@@ -158,6 +160,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@podcastly_bot](https://t.me/podcastly_bot) – Find new podcasts, deliver notification on new episods.
 * [@print_id_bot](https://t.me/print_id_bot) – Finds Telegram User ID, Chat ID, Group ID, and Channel ID, with [step-by-step guides](https://am10code.github.io/get-telegram-id/).
 * [Product Expiry Bot](https://github.com/Mazonia/product-expiry-bot) – AI-powered Telegram bot tracking grocery expirations, medication schedules, recurring bills, and warranty renewals with automated alerts.
+* [@prostovpnrubot](https://t.me/prostovpnrubot?start=v1_p5_awetg) – VPN subscription for the Happ app issued right in Telegram.
 * [@ProzzoroUkraineBot](https://t.me/ProzzoroUkraineBot) – [Open Source](https://github.com/vovasik07/zakupvarta) monitors Ukrainian Prozorro procurements and sends matching tender and material-change alerts in Ukrainian.
 * [@PuntiFurbiBot](https://t.me/PuntiFurbiBot) – Italian-language bot for finding flights in euros, setting price alerts for one-way routes, and sharing routes in Telegram.
 * [@QRdxbot](https://t.me/QRdxbot) – Turns a link or any text into a QR code in a private chat, inline in any chat or with /qr in a group, with PNG and SVG downloads.
@@ -181,6 +184,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [ShopSavvy](https://github.com/shopsavvy/telegram-shopsavvy-bot) – Open-source, self-hosted bot for product search, price comparison across retailers, and trending deal discovery.
 * [@SignalDigest_Bot](https://t.me/SignalDigest_Bot) – AI-curated daily news digest for Telegram. Pick your topics (AI, tech, markets, crypto, world news) and receive 5–10 curated stories with source citations every day. Free tier: 3 stories/day. Paid: $5/month.
 * [@SnapPlateBot](https://t.me/SnapPlateBot) – AI calorie counter: send a food photo, get calories & macros in 5 seconds.
+* [@SolanaRugCheckerBot](https://t.me/SolanaRugCheckerBot) – Checks Solana tokens for rug-pull risk in DMs and groups with a SAFE / CAUTION / DANGER verdict.
 * [@SpeechToTextFreeBot](https://t.me/SpeechToTextFreeBot) – Free bot that turns voice messages, video notes, audio and video files into text.
 * [@SplitTabsBot](https://t.me/SplitTabsBot?start=awesome) – Splits group bills and tracks who owes what. Free tier, one-time 150 Stars Pro upgrade, Mini App included.
 * [@SquelchAlertsBot](https://t.me/SquelchAlertsBot?start=awesome) – Crypto market alerts you choose, from whale moves, funding extremes and liquidations to new exchange listings, scam-token warnings and early exchange news, with a 24-hour free trial.
@@ -231,6 +235,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@xiaolangzaibot](https://t.me/xiaolangzaibot) – [Open Source](https://github.com/luoyanglang/AI-Anti-Spam-Bot) AI-powered anti-spam bot that detects and removes spam in text, images, and stickers. Supports multiple AI models (OpenAI, Qwen, DeepSeek).
 * [@ximanager_bot](https://t.me/ximanager_bot) – 🀄️ An AI-powered Telegram bot styled as Xi’s personal assistant. The great leader’s personal aide, ready to answer the questions of people.
 * [@Ya_Disk_Bot](https://t.me/Ya_Disk_Bot) – Integration of Yandex.Disk. This bot can upload different files (photos, video, audio, etc.) to Yandex.Disk (cloud storage).
+* [@yekpremium_bot](https://t.me/yekpremium_bot) – Buy Telegram Premium and Telegram Stars with Iranian bank cards in Persian, delivered as a gift to your username without sharing a login code.
 * [@Ygift_bot](https://t.me/Ygift_bot) – Telegram collectible gift valuation, floor prices across markets, portfolio tracking, and live price analytics ([giftcheckertg.com](https://giftcheckertg.com)).
 * [@YourAriaBot](https://t.me/YourAriaBot) – Premium AI personal assistant with personality. Warm, sharp, and playful. 20 free msgs, 300 Stars/mo (~\$3). Privacy-first (RAM-only conversations).
 * [@zodiac_bot](https://telegram.me/zodiac_bot) – Bot shows your horoscope.
@@ -273,6 +278,7 @@ In all inline bots, you need to enter @botname, type words and wait for response
 * [@CavegramBot](https://telegram.me/CavegramBot) – Turn your group chat into a drawing party with Telephone, Squiggle and Monster: everyone draws in private with the bot, and the bot unfolds all the results in the chat at the end.
 * [Couscous: Guess the Word (@play_couscous_bot)](https://t.me/play_couscous_bot?startapp=src_github_ebertti) – Ask yes-or-no questions until you can name the secret word a painted couscous is thinking of, with a new riddle of the day for everyone.
 * [@DailyScorefootbot](https://t.me/DailyScorefootbot/play?startapp=src_github) – Daily Score: guess the score of the big football match of the day and climb the leaderboard with your friends.
+* [Farm Clicker (@clicker_farm_bot)](https://t.me/clicker_farm_bot?startapp=c_github) – Free idle farming Mini App game: grow crops, build up a farm city and climb ranks with friends, in 30 languages.
 * [@gamebot](https://telegram.me/gamebot) – Official telegram bot for HTML5 gaming.
 * [@gamee](https://telegram.me/gamee) – Official telegram bot for HTML5 gaming of [Gamee](https://www.gamee.com/) platform.
 * [Games with Friends (@BoardingGames_bot)](https://t.me/BoardingGames_bot?start=src_catalog_ebertti) – Board and card games with friends or bots, plus solo puzzles including Sudoku and 2048.
@@ -306,6 +312,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Papercraft Book](https://papercraft.tmat.me/book) – Learn to develop user-friendly, feature-rich, and stable bots.
 * [send21 Telegram Shop](https://github.com/send21io/send21-telegram-shop) – Open-source TypeScript shop bot with a cart, stock tracking and one crypto pay link per order.
 * [Telegram AI Bot Lite](https://github.com/nimaai1528/telegram-ai-bot-lite) – Zero-dependency Netlify Functions template for a Gemini AI chat bot with automatic Groq fallback, MIT.
+* [Telegram AI Bot RU/KZ Starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter) – Open-source aiogram 3 starter bot for AI chat with Russian and Kazakh UI.
 * [Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui) – Agent skill for Claude Code, Codex, Cursor and other coding agents that designs bot messages, keyboards, buttons, navigation and streaming AI replies, updated with every new Bot API release.
 * [Telegram Mini App Offerwall](https://github.com/moonetix/telegram-mini-app-offerwall) – Node.js Mini App server that validates initData, signs Moonetix offerwall links and credits coins from verified postbacks, with no npm dependencies.
 * [Telegram Stars Bot Boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) – Zero-dependency Cloudflare Workers + D1 template for a bot that sells subscriptions for Telegram Stars: invoices, pre-checkout checks, idempotent crediting and refunds.
@@ -427,6 +434,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [FinchGram](https://www.finchgram.com) – [Open Source](https://github.com/FinchGram/FinchGram) Unofficial open-source Telegram client for macOS, written in Rust with a Slint UI, that also exposes an MCP stdio server via `finchgram mcp`.
  * [FlowCastle SDK](https://github.com/FlowCastle/flowcastle-sdk) – MIT middleware for grammY, Telegraf, aiogram and python-telegram-bot that adds a contact CRM, live chat, broadcasts, and conversion analytics to an existing bot.
  * [Formgong](https://formgong.com/en/integrations/telegram/) – Form backend that sends website contact form submissions to a Telegram chat or group, so the bot token never sits in the page code.
+ * [GramClaw](https://gramclaw.com) – Telegram outreach CRM that connects your own Telegram accounts to a shared inbox, sales pipeline, and throttled follow-up campaigns.
  * [Guidegram](https://github.com/guidegram/guidegram) – High-capacity multi-account Telegram desktop client (100+ isolated profiles with proxies), featuring Ghost Mode, anti-delete audit shield, user presence tracking, group analytics, and a built-in MCP server for AI coding agents.
  * [Hortay](https://play.google.com/store/apps/details?id=dev.lyo.hortay) – [Open Source](https://github.com/LyoSU/hortay-android) Android app that shows every Telegram channel you follow in one feed and can read public channels without an account.
  * [Jellyfin Telegram Channel Sync](https://github.com/GeiserX/jellyfin-telegram-channel-sync) – Syncs Jellyfin user access with Telegram channel membership.
@@ -501,11 +509,12 @@ Challenge your friends in MULTIPLAYER mode!
  * [Fix42 Sticker Converter](https://fix42.com/tools/sticker-converter/) – Free web tool that converts video and GIF files into Telegram WebM video stickers and Discord APNG stickers within each platform's size and length limits.
  * [Handles API](https://handlesapi.com/telegram-api) – REST API that returns public Telegram channel and group data as JSON, including subscriber counts, views and reach, alongside eight other social platforms.
  * [Juncts](https://juncts.com) – Browser inbox that brings Telegram, WhatsApp, LinkedIn, X and Instagram messages into one view, with an MCP server for AI assistants.
+ * [kwant](https://kwant.si) – Open-source, self-hosted team of AI bots in one Rust binary that you can chat with and approve risky steps from in Telegram.
  * [LurkAPI](https://lurkapi.com/docs/telegram) – REST API and MCP server that returns a public Telegram channel's profile, latest posts or a single post as JSON, with exact subscriber counts, views, media and reactions, without a Telegram account.
  * [OneTag](https://github.com/fengyiqicoder/onetag) – Open-source bot that lets people in a Telegram group or a Discord or Slack channel ask questions and get answers from a Claude Code session running on the owner's machine.
+ * [PostWharf](https://postwharf.com) – Cross-posting tool that publishes to Telegram channels and groups through your own bot and to other social networks.
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
  * [Tivrin Job Alerts Bot](https://github.com/Tivrin/tivrin-job-alerts-bot) – Open-source, zero-dependency bot for Telegram, Discord, Slack, and webhooks that posts direct-employer job alerts from public RSS/JSON feeds and Streamable HTTP MCP.
- * [kwant](https://kwant.si) – Open-source, self-hosted team of AI bots in one Rust binary that you can chat with and approve risky steps from in Telegram.
  * [write-like-me](https://github.com/schmidtjanphilipp96-lang/write-like-me) – Open-source Claude Code plugin that learns how you text from your own Telegram or WhatsApp chat export and drafts messages in your voice, with a blind test against your real replies.
 
 ## Skills
@@ -588,6 +597,7 @@ _waiting_
 * [CrossMeme](https://crossmeme.app/) – Comparison of Telegram memecoin trading bots by supported chains, fees and features.
 * [DirectoryTG](https://directorytg.com/) – Explore Premium Telegram Channels, Apps, Games, Bots, and Groups
 * [Gram News](https://gramnews.org/) – Telegram and TON news with a catalogue of channels, Mini Apps, emoji and sticker packs, collectible gifts and +888 numbers.
+* [Meet2Vibe](https://meet2vibe.net/) – Catalog of Telegram channels and groups with tags, search and shareable selections.
 * [statiko.io](https://statiko.io/) – Telegram public channel analytics and directory platform. Continuously monitors post editing and deletion, provides detailed statistics and insights for channels.
 * [TDirectory](https://tdirectory.me/) – Search popular Telegram Channels, Groups and Bots
 * [Teleboard](https://telegram.exposed) – Directory of active public groups by topic and language, ranked by measured activity; silent groups are retired.
