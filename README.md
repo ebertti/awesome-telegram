@@ -234,6 +234,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@WordADayLearnBot](https://t.me/WordADayLearnBot?start=awesome) – One spaced-repetition vocabulary card a day, by DM, from a 300-word English catalog.
 * [@xiaolangzaibot](https://t.me/xiaolangzaibot) – [Open Source](https://github.com/luoyanglang/AI-Anti-Spam-Bot) AI-powered anti-spam bot that detects and removes spam in text, images, and stickers. Supports multiple AI models (OpenAI, Qwen, DeepSeek).
 * [@ximanager_bot](https://t.me/ximanager_bot) – 🀄️ An AI-powered Telegram bot styled as Xi’s personal assistant. The great leader’s personal aide, ready to answer the questions of people.
+* [@xora_finance_bot](https://t.me/xora_finance_bot/app) - Custodial multi-asset crypto wallet and Telegram Mini App for XRP, BTC, TRX, XLM, and GRAM on TON with cross-chain swaps and direct on-chain withdrawals ([xora.finance](https://xora.finance)).
 * [@Ya_Disk_Bot](https://t.me/Ya_Disk_Bot) – Integration of Yandex.Disk. This bot can upload different files (photos, video, audio, etc.) to Yandex.Disk (cloud storage).
 * [@yekpremium_bot](https://t.me/yekpremium_bot) – Buy Telegram Premium and Telegram Stars with Iranian bank cards in Persian, delivered as a gift to your username without sharing a login code.
 * [@Ygift_bot](https://t.me/Ygift_bot) – Telegram collectible gift valuation, floor prices across markets, portfolio tracking, and live price analytics ([giftcheckertg.com](https://giftcheckertg.com)).
