@@ -211,6 +211,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [TikTok Live Recorder | TikRec](https://t.me/tikrec_live_bot) – [Open Source](https://github.com/Michele0303/tiktok-live-recorder) bot that records TikTok live streams and delivers the MP4 to your Telegram chat. Free, with a public archive at [tikrec.com](https://tikrec.com).
 * [@TimeSheetProBot](https://t.me/TimeSheetProBot?start=awesome) – Clock in/out or log hours by DM, totaled per client.
 * [@TinyTelegramToolsBot](https://t.me/TinyTelegramToolsBot?start=awesome) – Suite of anonymous messages, reminders, bill splitting and habit-tracking Mini Apps.
+* [@trading_intel_radar_bot](https://t.me/trading_intel_radar_bot) – Free token contract safety checks (honeypot, rug pull risk, taxes, ownership) on 8 chains, usable in private chats and groups, plus perp funding spreads and new pool risk scores.
 * [@TriviaDailyProBot](https://t.me/TriviaDailyProBot?start=awesome) – One daily trivia question as a native quiz poll, with a weekly group leaderboard.
 * [@TSocialAppBot](https://t.me/TSocialAppBot) – TikTok-style social Mini App for Telegram: short clips, trending creators, AI chat characters.
 * [@TvHub_Bot](https://t.me/TvHub_Bot) – Executes crypto trading signals that you forward from Telegram channels on the exchange accounts you connect in [TV-Hub](https://www.tv-hub.org/).
