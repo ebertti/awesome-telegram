@@ -353,6 +353,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) – Telegram Bot API for Node.js
  * [Telegraf](https://github.com/telegraf/telegraf) – Telegram bot framework (JavaScript, Typescript, Node.js)
  * [telegram-links](https://github.com/siteboss777-lgtm/telegram-links) – Builds and validates every t.me and tg:// link format Telegram documents — bot deep links, Mini App, share, phone, public and private posts — with zero dependencies and no network calls.
+ * [Telegram Serverless Bot Starter](https://github.com/SentinelBotsLabs/telegram-serverless-bot) – Free, zero-build JavaScript (Node.js ESM) bot and Mini App starter template for Telegram Serverless (@tgcloud/cli@0.3.0) with KV sessions, SQLite outbox, Telegram Stars, and offline tests.
  * [telegram.link](https://github.com/enricostara/telegram.link) – Telegram API library (JavaScript, Node.js)
  * [tg-rich-messages](https://github.com/vdistortion/tg-rich-messages) – Platform-independent TypeScript builder for Telegram Rich Messages (HTML mode). Zero dependencies, fully typed, tree-shakeable.
 
