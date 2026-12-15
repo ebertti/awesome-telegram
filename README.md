@@ -318,6 +318,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Telegram Mini App Offerwall](https://github.com/moonetix/telegram-mini-app-offerwall) – Node.js Mini App server that validates initData, signs Moonetix offerwall links and credits coins from verified postbacks, with no npm dependencies.
 * [Telegram Stars Bot Boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) – Zero-dependency Cloudflare Workers + D1 template for a bot that sells subscriptions for Telegram Stars: invoices, pre-checkout checks, idempotent crediting and refunds.
 * [telegym](https://github.com/kolomiichenko/telegym) – Load-test any Telegram bot with a drop-in Bot API mock and k6 virtual users.
+* [tgcloud-kit](https://github.com/w4nss/tgcloud-kit) – Open-source Cron, delayed timers, persistent queues and rate-limit-safe broadcaster for Telegram Serverless (tgcloud.ai) and Bot API, zero Redis, with a zero-npm client and React dashboard.
 * [TgPay Crypto Paid Channel Bot](https://github.com/tgpaycrypto/merchant-api/tree/main/examples/telegram-bot) – Open-source aiogram 3 example that sells access to a private channel for crypto through the TgPay Crypto Merchant API, with signed webhooks and a testnet demo.
 
 ### Bot Libs
