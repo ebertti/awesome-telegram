@@ -294,6 +294,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Oh My Dog! (@OhMyDogMobileBot)](https://t.me/OhMyDogMobileBot) – Free idle card RPG in which a talking Dog God summons an army of dog heroes, with auto-battles, PvP arena and guilds.
 * [Petto (@PettoGameBot)](https://t.me/PettoGameBot?start=src_github) – Free tamagotchi-style virtual pet where you raise a kitten, puppy, hamster, bunny or chick, alone or as one shared pet in a group chat, in English, Russian and Ukrainian.
 * [Sapero (@sapero_game_bot)](https://sapero.games/en) – Minesweeper with no-guess boards and 1v1 races against other players, in the browser or as a Telegram Mini App.
+* [@shashki_v_chate_bot](https://t.me/shashki_v_chate_bot/play?startapp=src_awesome) – Checkers as a Mini App: play against a cat bot or with a friend by link, in 9 languages.
 * [@SpyPartyProBot](https://t.me/SpyPartyProBot?start=botlist) – Find-the-spy game for 3–12 players in Telegram groups, with secret locations sent by private message.
 * [Together (@GameTogetherBot)](https://t.me/GameTogetherBot?start=src_awesome_telegram) – A question game for deeper conversations, played as a Mini App: everyone answers the same question in private, then all answers are revealed at once.
 * [@TrueMafiaBot](https://t.me/TrueMafiaBot) – Play Mafia in Telegram groups.
