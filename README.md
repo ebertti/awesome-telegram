@@ -431,6 +431,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [BanOnExit](https://github.com/BotMaven/BanOnExit) – Automatically ban users who join and leave your Telegram groups or channels within a configurable time frame
  * [Claude Telegram Supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) – Drop-in upgrade for the official Claude Code Telegram plugin that adds voice transcription and replies, message history and memory, live tool progress, and a self-restarting daemon.
  * [conductor-telegram](https://github.com/belongnet/conductor-telegram) – Open-source bot for remote control of Conductor coding-agent workspaces from Telegram.
+ * [DataRelay Telegram Channel Scraper](https://apify.com/datarelay/telegram-channel-scraper) – Hosted tool that exports posts of public Telegram channels (text, views, reactions, media links) to JSON or CSV over an API, paid per result.
  * [Dripl.ai](https://dripl.ai) – Web dashboard that schedules recurring messages and runs rule-based auto-forwarding across several connected Telegram accounts.
  * [FinchGram](https://www.finchgram.com) – [Open Source](https://github.com/FinchGram/FinchGram) Unofficial open-source Telegram client for macOS, written in Rust with a Slint UI, that also exposes an MCP stdio server via `finchgram mcp`.
  * [FlowCastle SDK](https://github.com/FlowCastle/flowcastle-sdk) – MIT middleware for grammY, Telegraf, aiogram and python-telegram-bot that adds a contact CRM, live chat, broadcasts, and conversion analytics to an existing bot.
