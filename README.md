@@ -221,6 +221,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@vacato_bot](https://t.me/vacato_bot) – RDAP domain watchlist that alerts when a taken name looks available ([Vacato](https://vacato.io)). Free: 10 domains.
 * [@vid_download_robot](https://t.me/vid_download_robot) – Download videos from YouTube, VK Video, Instagram, TikTok, Likee, and 1,800+ platforms completely free of charge.
 * [@vidhubx_bot](https://t.me/vidhubx_bot?start=src_gh_ebertti) – Video downloader that sends back the video or just the audio from links on YouTube, TikTok, Instagram, X and other sites.
+* [@virtflowers_bot](https://t.me/virtflowers_bot?start=c_gh_ebertti) – Mini App to send virtual 3D flower bouquets with a message to any chat and place them on a real table in AR through the phone camera ([website](https://virtflowers.com)).
 * [@vocara_ai_bot](https://t.me/vocara_ai_bot?start=awesome) – Text to speech bot with 18,000+ AI voices in 95 languages that replies with an MP3.
 * [@voice_translator_bot](https://t.me/voice_translator_bot) – bot for translating voice messages into other languages (speech-to-speech).
 * [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) bot that turns voice messages and audio files into text, in private chats and in groups.
