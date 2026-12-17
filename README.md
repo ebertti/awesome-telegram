@@ -534,6 +534,7 @@ _waiting_
 * [awesome-telegram-dev-groups-uz](https://github.com/doniyor2109/awesome-telegram-dev-groups-uz) – Collection of Uzbek Telegram dev groups
 * [@awesometelegram](https://telegram.me/awesometelegram) – Official group for this awesome list.
 * [@css_ru](https://t.me/css_ru) – Discussion about CSS, and solving issues
+* [@cybergahlab](https://t.me/cybergahlab) – Open lab for cybersecurity, OSINT, local AI and software development (Turkish, English, Kurmanji).
 * [@flowtype_ru](https://telegram.me/flowtype_ru) – Flow type static checker for JS
 * [@frontend_ru](https://t.me/frontend_ru) – Community of web-frontend developers
 * [@geeksChat](https://telegram.me/geeksChat) – Discussion about Telegram, Tech News and Bots.
