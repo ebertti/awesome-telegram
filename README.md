@@ -59,6 +59,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@beefyguard_bot](https://t.me/beefyguard_bot) – Anti-impersonation bot for crypto/Web3 groups.
 * [@BellchainBot](https://t.me/BellchainBot) – Builds crypto alerts from indicator nodes in [Bellchain](https://bellchain.app/en/) and delivers them with a chart.
 * [@BirthdayReminderProBot](https://t.me/BirthdayReminderProBot?start=awesome) – Members save their birthday once; the bot greets them in the group and warns everyone else the day before.
+* [@BitpontBot](https://t.me/BitpontBot) – Look up token contracts and request swap or bridge quotes with [Bitpont’s Telegram commands](https://www.bitpont.com/telegram/).
 * [@Blluchatbot](https://t.me/Blluchatbot) – [Open Source](https://github.com/Moorgan21/bluechat) Anonymous chat bot that connects users randomly or by filters (gender, age, location); includes AI profile moderation and abuse-report judging (Gemini Vision + DeepSeek).
 * [@BloggersMarketBot](https://t.me/BloggersMarketBot?start=awesome) – Micro-blogger marketplace for promoting Instagram Reels: real bloggers watch, like and comment, send the Reel to friends and repost it to their stories with a link sticker. Mini App, pay with USDT or Telegram Stars.
 * [@botfromzero_club_bot](https://t.me/botfromzero_club_bot) – Membership-management demo with a free read-only Mini App preview and fixed-term access purchased in Telegram Stars without automatic renewal.
