@@ -450,6 +450,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [paperclip-telegram](https://github.com/iosayin/paperclip-telegram) – Self-hosted bot that sends Paperclip AI agent approval cards and questions to a single Telegram chat and writes the answers from inline buttons back to Paperclip.
  * [Quill](https://github.com/shinycake/quill) – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
  * [rtg](https://github.com/bercly0b/rtg) – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
+ * [Segova Agent](https://github.com/dmitriysegov/segova-agent) – Self-hosted Telegram bot that edits a Vite website with an LLM, sends the diff and screenshots, and commits and deploys only after you approve.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
  * [Summarix](https://github.com/AndreySukhanov/summarix-telegram) – Self-hosted bot that reads the channels you follow and sends one daily AI digest with links to every post.
  * [SVG to TGS](https://svgtotgs.com) – Browser-based SVG animation editor and TGS exporter for Telegram animated stickers and custom emoji.
