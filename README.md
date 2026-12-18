@@ -451,6 +451,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Quill](https://github.com/shinycake/quill) – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
  * [rtg](https://github.com/bercly0b/rtg) – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
+ * [Sofagram](https://sofagram.github.io) – Unofficial Telegram client for Android TV, Google TV and Fire TV that plays the videos from your own chats and channels with the TV remote, with posts and chats coming in later updates.
  * [Summarix](https://github.com/AndreySukhanov/summarix-telegram) – Self-hosted bot that reads the channels you follow and sends one daily AI digest with links to every post.
  * [SVG to TGS](https://svgtotgs.com) – Browser-based SVG animation editor and TGS exporter for Telegram animated stickers and custom emoji.
  * [TeleBotBuilder](https://telebotbuilder.com) – No-code visual builder for Telegram bots on web and Android, with an AI builder, templates, broadcasts, live chat and Telegram Stars payments.
@@ -502,7 +503,6 @@ Challenge your friends in MULTIPLAYER mode!
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
- * [Sofagram](https://sofagram.github.io) – Unofficial Telegram client for Android TV, Google TV and Fire TV that plays the videos from your own chats and channels with the TV remote, with posts and chats coming in later updates.
 
 ## Multi-platform Tools
 
