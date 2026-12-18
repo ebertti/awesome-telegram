@@ -513,6 +513,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Handles API](https://handlesapi.com/telegram-api) – REST API that returns public Telegram channel and group data as JSON, including subscriber counts, views and reach, alongside eight other social platforms.
  * [Juncts](https://juncts.com) – Browser inbox that brings Telegram, WhatsApp, LinkedIn, X and Instagram messages into one view, with an MCP server for AI assistants.
  * [kwant](https://kwant.si) – Open-source, self-hosted team of AI bots in one Rust binary that you can chat with and approve risky steps from in Telegram.
+ * [LoopClaw](https://github.com/getloopscale/loopzero/tree/main/apps/loopclaw) - Open-source, self-hosted personal assistant: one AI agent that answers on Telegram, Slack, Discord, WhatsApp and other chat platforms, remembers across conversations and runs scheduled jobs.
  * [LurkAPI](https://lurkapi.com/docs/telegram) – REST API and MCP server that returns a public Telegram channel's profile, latest posts or a single post as JSON, with exact subscriber counts, views, media and reactions, without a Telegram account.
  * [OneTag](https://github.com/fengyiqicoder/onetag) – Open-source bot that lets people in a Telegram group or a Discord or Slack channel ask questions and get answers from a Claude Code session running on the owner's machine.
  * [PostWharf](https://postwharf.com) – Cross-posting tool that publishes to Telegram channels and groups through your own bot and to other social networks.
