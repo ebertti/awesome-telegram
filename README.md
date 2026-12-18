@@ -132,6 +132,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@LimzoRobot](https://t.me/LimzoRobot?start=awesome_telegram) – Free anti-spam and moderation bot for groups with newcomer captcha and link scanning, plus member stats and levels.
 * [@lunka_vpn_bot](https://t.me/lunka_vpn_bot) – Subscription VPN you buy and set up right in Telegram: one link for up to five devices (in Russian).
 * [@m00dbot](https://t.me/m00dbot) – [Open Source](https://github.com/dizballanze/m00dbot) bot for self-testing of anxiety and depression.
+* [@Makerdropbot](https://t.me/Makerdropbot?start=src_gh_awesometg) – Free bot that finds AliExpress upgrades and accessories for your 3D printer, Pi, VR headset or drone, with price-drop alerts (EN/HE).
 * [Manolo Bot](https://github.com/cccaballero/manolo_bot) – Self-hosted Telegram AI chat bot and Python library with an LLM agent loop, MCP tools, RAG and support for OpenAI, Gemini or local models.
 * [Media Downloader Bot](https://github.com/Mazonia/media-downloader-bot) – Self-hosted Telegram bot for downloading user-authorized social media videos and audio with an intelligent 100MB pre-download size guard.
 * [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=awesome) – Downloads TikTok and Instagram videos by link with hidden metadata removed and a short report of what was removed, free, files up to 50 MB.
