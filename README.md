@@ -58,6 +58,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@base64hubbot](https://t.me/base64hubbot) – Encodes and decodes Base64 in private chats, in groups and inline, including files, URL-safe Base64 and data URIs.
 * [@beefyguard_bot](https://t.me/beefyguard_bot) – Anti-impersonation bot for crypto/Web3 groups.
 * [@BellchainBot](https://t.me/BellchainBot) – Builds crypto alerts from indicator nodes in [Bellchain](https://bellchain.app/en/) and delivers them with a chart.
+* [@beri_games_bot](https://t.me/beri_games_bot) – Compares game prices in Russia across key stores, gifts and Steam, with price alerts and Steam wishlist import.
 * [@BirthdayReminderProBot](https://t.me/BirthdayReminderProBot?start=awesome) – Members save their birthday once; the bot greets them in the group and warns everyone else the day before.
 * [@Blluchatbot](https://t.me/Blluchatbot) – [Open Source](https://github.com/Moorgan21/bluechat) Anonymous chat bot that connects users randomly or by filters (gender, age, location); includes AI profile moderation and abuse-report judging (Gemini Vision + DeepSeek).
 * [@BloggersMarketBot](https://t.me/BloggersMarketBot?start=awesome) – Micro-blogger marketplace for promoting Instagram Reels: real bloggers watch, like and comment, send the Reel to friends and repost it to their stories with a link sticker. Mini App, pay with USDT or Telegram Stars.
