@@ -293,6 +293,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@BotFather](https://telegram.me/botfather) – Official bot to create new bot accounts and manage your existing bots.
 * [@botoid](https://t.me/botoid) – Telegram Developers chat (ru).
 * [@BotSupport](https://telegram.me/botsupport) – Official bot for platform support.
+* [Deployka](https://deployka.dev/en/telegram-bot-hosting) – Managed hosting for Telegram bots built from a ZIP or GitHub repo.
 * [FlowCastle](https://flowcastle.ai) – Visual flow builder for creating and managing Telegram bots, with an MCP server for AI agents.
 * [LivePair Bots](https://github.com/livepairai/livepair-bots) – Zero-dependency Node templates for AI image/video generation bots on Telegram, Discord, and n8n.
 * [MOTSELL Telegram VPS example](https://github.com/motsell/motsell-telegram-bot-vps) – Minimal standard-library Python polling bot with a systemd service, persistent update offset, and mocked restart tests.
@@ -302,7 +303,6 @@ Challenge your friends in MULTIPLAYER mode!
 * [Telegram Stars Bot Boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) – Zero-dependency Cloudflare Workers + D1 template for a bot that sells subscriptions for Telegram Stars: invoices, pre-checkout checks, idempotent crediting and refunds.
 * [telegym](https://github.com/kolomiichenko/telegym) – Load-test any Telegram bot with a drop-in Bot API mock and k6 virtual users.
 * [TgPay Crypto Paid Channel Bot](https://github.com/tgpaycrypto/merchant-api/tree/main/examples/telegram-bot) – Open-source aiogram 3 example that sells access to a private channel for crypto through the TgPay Crypto Merchant API, with signed webhooks and a testnet demo.
-* [Deployka](https://deployka.dev/en/telegram-bot-hosting) – Managed hosting for Telegram bots that builds a container from a ZIP or GitHub repo with your BOT_TOKEN, with logs and a free starter tier.
 
 ### Bot Libs
 
