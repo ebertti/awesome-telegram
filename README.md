@@ -428,7 +428,8 @@ Challenge your friends in MULTIPLAYER mode!
  * [AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/) – Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login.
  * [ALinkgram](https://alinkgram.com) – Unofficial, closed-source third-party Telegram client for iPhone with two-level Saved Messages folders, NAS storage over WebDAV or SMB, and group spam filtering.
  * [Apps Father](https://apps-father.com) – AI no-code builder that turns a plain-text description into a full Telegram Mini App with built-in Telegram Stars and TON payments.
- * [BanOnExit](https://github.com/BotMaven/BanOnExit) – Automatically ban users who join and leave your Telegram groups or channels within a configurable time frame
+ * [BanOnExit](https://github.com/BotMaven/BanOnExit) – Automatically ban users who join and leave your Telegram groups or channels within a configurable tme frame
+ * [Booking Appointment Bot](https://github.com/ErnestKostevich/booking-appointment-bot) – Self-hosted aiogram v3 and SQLite Telegram bot for online appointment booking with atomic slot locking and reminders.
  * [Claude Telegram Supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) – Drop-in upgrade for the official Claude Code Telegram plugin that adds voice transcription and replies, message history and memory, live tool progress, and a self-restarting daemon.
  * [conductor-telegram](https://github.com/belongnet/conductor-telegram) – Open-source bot for remote control of Conductor coding-agent workspaces from Telegram.
  * [Dripl.ai](https://dripl.ai) – Web dashboard that schedules recurring messages and runs rule-based auto-forwarding across several connected Telegram accounts.
