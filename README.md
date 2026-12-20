@@ -601,6 +601,7 @@ _waiting_
 * [DirectoryTG](https://directorytg.com/) – Explore Premium Telegram Channels, Apps, Games, Bots, and Groups
 * [Gram News](https://gramnews.org/) – Telegram and TON news with a catalogue of channels, Mini Apps, emoji and sticker packs, collectible gifts and +888 numbers.
 * [Meet2Vibe](https://meet2vibe.net/) – Catalog of Telegram channels and groups with tags, search and shareable selections.
+* [QuSou](https://qusou.app/) – Chinese and global public Telegram channel and post search (286K+ channels/groups, 54M+ indexed posts); free, no login, SimHash deduplication, 14 read-only MCP tools and an 18,270-row CC BY 4.0 open dataset.
 * [statiko.io](https://statiko.io/) – Telegram public channel analytics and directory platform. Continuously monitors post editing and deletion, provides detailed statistics and insights for channels.
 * [TDirectory](https://tdirectory.me/) – Search popular Telegram Channels, Groups and Bots
 * [Teleboard](https://telegram.exposed) – Directory of active public groups by topic and language, ranked by measured activity; silent groups are retired.
