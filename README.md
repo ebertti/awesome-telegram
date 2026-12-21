@@ -205,6 +205,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@tempmail_hub_bot](https://t.me/tempmail_hub_bot) – Temporary email inside Telegram: create a disposable address and get emails and confirmation codes right in the chat, no sign-up, inbox lives up to 7 days.
 * [@TermiGram_Robot](https://t.me/TermiGram_Robot) – SSH terminal and SFTP file manager in a Telegram Mini App for externally reachable servers, with a permanent free tier.
 * [@TheCabalBuyBot](https://t.me/TheCabalBuyBot) – Tracks token calls in crypto groups with buy alerts, call cards and public caller hit rates on [The Cabal](https://thecabal.app).
+* [@TheNoteAppBot](https://t.me/TheNoteAppBot) – Saves forwarded Telegram posts and quick notes to [TheNote.app](https://thenote.app/tg), with text, photos, videos and files synced to the web, Mac, iPhone and Android.
 * [@TheZeusBuybot](https://t.me/TheZeusBuybot) – Crypto buy alerts for token groups that name each buyer, with a live trending channel.
 * [@TickMyPriceBot](https://t.me/TickMyPriceBot?start=awesome) – Crypto price alerts: set a coin and a target level, and get pinged when the market crosses it, plus live prices and charts. Free tier, one-time 150 Stars Pro upgrade, Mini App included.
 * [@TikTapSaveBot](https://t.me/TikTapSaveBot) – Downloads TikTok, Instagram and X videos in HD right inside Telegram, and works inline.
