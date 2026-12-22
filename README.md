@@ -583,6 +583,7 @@ _waiting_
 * [The Devs](https://t.me/thedevs) – The Devs community on Telegram.
 * [travelpics](https://telegram.me/travelpics) – Best photos from all over the world.
 * [WorldChannels](https://telegram.me/WorldChannels) – World catalog of Telegram Channels and Bots.
+* [Dan Okhlopkov](https://t.me/danokhlopkov) – Russian-language notes on AI agents, vibe coding and the Telegram bot ecosystem.
 
 ## Bot Stores
 
