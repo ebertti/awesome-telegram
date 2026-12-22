@@ -107,6 +107,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@freezecheck_bot](https://t.me/freezecheck_bot) – Checks a TRON USDT (TRC-20) wallet for AML risk and Tether freeze risk: source of funds, Tether blacklist status and look-alike addresses, free.
 * [@fStikBot](https://t.me/fStikBot) – [Open Source](https://github.com/LyoSU/fStikBot) Creates, copies and edits sticker, emoji and video packs, with inline search across a public catalog.
 * [@get_text_out_bot](https://t.me/get_text_out_bot) – [ImgTxtApp](https://imgtxtapp.laviolab.com/) bot that extracts editable text from photos, screenshots, documents and Instagram carousels.
+* [@getid_adminhub_bot](https://t.me/getid_adminhub_bot) – Free bot that shows your Telegram ID and the ID of any person, bot, group or channel you pick with a button, by [AdminHub](https://adminhub.tools).
 * [@github_gist_bot](https://t.me/github_gist_bot) – Bot uploads text and documents to GitHub Gist.
 * [@GithubMnager_Bot](https://t.me/GithubMnager_Bot) – Uploads a zip to a GitHub repo, or downloads any repo you have authorized access to (public or private) with a custom branch choice.
 * [Group Shield (@WordRaceGroupBot)](https://t.me/WordRaceGroupBot) – Deletes links and the words you pick, mutes floods, and stays off until an admin switches it on.
