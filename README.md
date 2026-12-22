@@ -541,6 +541,7 @@ _waiting_
 * [@macOS_ru](https://telegram.me/macOS_ru) – Discussion about macOS (russian)
 * [@pythontelegrambotgroup](https://telegram.me/pythontelegrambotgroup) – Official group for discussions around python-telegram-bot library.
 * [The Devs Group](https://thedevs.network/) – A network of groups for developers and programmers.
+* [@ohld_chat](https://t.me/ohld_chat) – Russian-language chat of AI coding agent users: Claude Code, Codex, MCP and skills; join by request.
 
 ## Channels
 
