@@ -500,6 +500,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [TON Stories](https://tonstories.com/) – Marketplace where advertisers book sponsored Telegram Stories with creators and track clicks for each placement.
  * [trip2g](https://trip2g.com) – [Open Source](https://github.com/trip2g/trip2g) Self-hosted publisher that turns Obsidian notes into posts for Telegram channels and a website at the same time.
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
+ * [VelaTV](https://velatv.org) – Native Android TV, Google TV, and Android video player for streaming personal video files from your own Telegram chats, Google Drive, SMB/NAS, and WebDAV with a D-pad UI, Auto Frame Rate (AFR), and a capped self-cleaning cache for 8GB/16GB TV sticks (30-day free trial, paid subscription after).
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
 
