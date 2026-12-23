@@ -266,6 +266,7 @@ In all inline bots, you need to enter @botname, type words and wait for response
 * [@pic](https://telegram.me/pic) – Official Pictures from Yandex.
 * [@relevantxkcdbot](https://telegram.me/relevantxkcdbot) – Search XKCD comics.
 * [@seekabot_bot](https://t.me/seekabot_bot) – Inline search for the tg.bot directory of human-reviewed bots.
+* [@ttdatalab_bot](https://t.me/ttdatalab_bot) – Table tennis player statistics for the last 3 months: type a player's name in any chat.
 * [@UtAZBot](https://telegram.me/UtAZBot) – Fast inline utility bot for calendar, worldwide timezones, translation, search and more, with twin [@AZTooBot](https://t.me/AZTooBot) as backup.
 * [@vid](https://telegram.me/vid) – Official YouTube videos.
 * [@vote](https://telegram.me/vote) – Official Pool generator on your conversation.
