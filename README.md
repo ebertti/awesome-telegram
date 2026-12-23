@@ -573,6 +573,7 @@ _waiting_
 * [HistoryInPictures](https://telegram.me/HistoryInPictures) – If you want to understand today, you have to search yesterday.
 * [Kubernative](https://t.me/kubernative) – News, tools, and articles about Kubernetes and other cloud native projects for DevOps & SRE engineers.
 * [linuxgram](https://telegram.me/linuxgram) – News and information from linux world.
+* [LupaDeals Promo](https://t.me/lupadeals) – Deals, coupons and pricing errors from Brazilian online stores, in Portuguese.
 * [Opensource Findings](https://t.me/opensource_findings) – Links and concise reviews on open-source tools, news, and talks about language-design, trends and fundamentals.
 * [Python + AI Channel](https://t.me/pythontrendingweekly) – A Chinese-language channel curating Python and AI articles, open-source projects, tools, podcasts and trending topics.
 * [Quark Pan Learning Hub](https://t.me/kuake0007) – Curated open learning resources, study guides, e-books, and developer toolkits shared via Quark Netdisk.
