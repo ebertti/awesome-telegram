@@ -539,6 +539,7 @@ _waiting_
 * [@geeksChat](https://telegram.me/geeksChat) – Discussion about Telegram, Tech News and Bots.
 * [@javascript_ru](https://t.me/javascript_ru) – Talking about Javascript
 * [@macOS_ru](https://telegram.me/macOS_ru) – Discussion about macOS (russian)
+* [@nanocurrency](https://t.me/nanocurrency) – Official English chat of the Nano (XNO) community, about a feeless digital currency with fast confirmation.
 * [@pythontelegrambotgroup](https://telegram.me/pythontelegrambotgroup) – Official group for discussions around python-telegram-bot library.
 * [The Devs Group](https://thedevs.network/) – A network of groups for developers and programmers.
 
