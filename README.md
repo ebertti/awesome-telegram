@@ -219,6 +219,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@Unlock2Link_bot](https://t.me/Unlock2Link_bot) – is a bot to shorten links and set up challenges like subscribe or follow social media accounts to unlock the link
 * [@userid_checkbot](https://t.me/userid_checkbot) – Instantly find your Telegram User ID, Chat ID, or Channel ID. Also available at [telegramuserid.com](https://telegramuserid.com).
 * [@vacato_bot](https://t.me/vacato_bot) – RDAP domain watchlist that alerts when a taken name looks available ([Vacato](https://vacato.io)). Free: 10 domains.
+* [@VeoBananaAI_bot](https://t.me/VeoBananaAI_bot?start=awesome) – Generate and edit 2K/4K images (Nano Banana 3) and 3–15s videos with native audio (Veo 3.1 & Omni 1.2) in 6 languages, with a Mini App studio, one free 2K trial image, and multi-chain USDT/USDC top-ups ([Open Source MCP](https://github.com/15tuanluongk46-code/nano-banana-veo-mcp)).
 * [@vid_download_robot](https://t.me/vid_download_robot) – Download videos from YouTube, VK Video, Instagram, TikTok, Likee, and 1,800+ platforms completely free of charge.
 * [@vidhubx_bot](https://t.me/vidhubx_bot?start=src_gh_ebertti) – Video downloader that sends back the video or just the audio from links on YouTube, TikTok, Instagram, X and other sites.
 * [@vocara_ai_bot](https://t.me/vocara_ai_bot?start=awesome) – Text to speech bot with 18,000+ AI voices in 95 languages that replies with an MP3.
