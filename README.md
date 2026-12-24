@@ -458,6 +458,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [TeleCrow](https://telecrow.com) – No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery.
  * [Telegram Ads MCP](https://github.com/furkankoykiran/telegram-ads-mcp) – Open-source MCP server for the official Telegram Ads API: manage accounts, ads, budgets, stats, audiences, pixels and targeting from AI agents, with read-only defaults and confirmation gates.
  * [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) – Apify actor that exports posts, views, reactions and media from public Telegram channels to JSON without a Telegram account, using the public t.me/s/ preview.
+ * [Telegram Channel Scraper Examples](https://github.com/MegaStretch23/telegram-channel-scraper-examples) – Free Python script that reads public channel posts from the web preview without an account, plus an example call to a paid hosted scraper.
  * [Telegram Chat ID Finder](https://www.fwrdsms.com/tools/telegram-chat-id) – Free browser page that lists the chats that messaged your bot, with each chat ID, by calling getUpdates straight from your browser.
  * [Telegram Client API Swagger](https://fedorabakumets.github.io/mtproto-swagger/index-en.html) – Interactive MTProto method reference with in-browser requests and OpenAPI JSON in 15 languages.
  * [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) – Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics.
@@ -502,7 +503,6 @@ Challenge your friends in MULTIPLAYER mode!
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
- * [Telegram Channel Scraper Examples](https://github.com/MegaStretch23/telegram-channel-scraper-examples) – Free Python script that reads public channel posts from the web preview without an account, plus an example call to a paid hosted scraper.
 
 ## Multi-platform Tools
 
