@@ -300,6 +300,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@TruthDareFriendsBot](https://t.me/TruthDareFriendsBot) – Truth or Dare for your own group chat, with each truth or dare sent to the chosen player by private message.
 * [@unobot](https://telegram.me/unobot) – UNO Bot.
 * [@Whoknowsmebestbot](https://t.me/Whoknowsmebestbot?start=src_github) – Who Knows Me Best: create a quiz about yourself and find out which friends and family know you best, in 10 languages.
+* [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) – Free browser and Telegram Mini App arcade with 36 handcrafted 3D WebGL mini games and an English/Chinese interface.
 
 ### Bot Development
 
