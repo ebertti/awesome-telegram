@@ -196,6 +196,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@strsystems_bot](https://t.me/strsystems_bot) – Steward turns short-term rental operations into a system: every booking auto-creates a job for the cleaner/maintenance crew in their own language, closed only with photo proof.
 * [Subgate (@MostLikelyToProBot)](https://t.me/MostLikelyToProBot) – Members must join your channel before they can write in your group.
 * [SubRadar (@SubRadarAppBot)](https://t.me/SubRadarAppBot) – Mini App with a daily radar of free subscriptions and games, plus a no-bank subscription tracker.
+* [@SubsFlowBot_bot](https://t.me/SubsFlowBot_bot?start=awesome) – Paid promotion for a channel, group or bot: visitors of the maintainer's own bots subscribe to you before they continue; measured traffic and a forecast are shown before you pay. From $20 in Telegram Stars or USDT, 33 languages.
 * [@SUCH](https://t.me/such) – feedback and support bot builder for channel admins, bot developers, business owners, and community managers.
 * [@TagEveryone_TheBot](https://t.me/TagEveryone_TheBot) –  is an [Open Source](https://github.com/Matt0550/TagEveryoneTelegramBot) Telegram bot that lets users mention all group members with /everyone﻿ or @all﻿, similar to Discord mentions. Members opt in via /in﻿, but new users are now added automatically.
 * [@TechCrunchBot](https://telegram.me/TechCrunchBot) – Official TechCrunch technology news bot.
