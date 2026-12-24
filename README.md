@@ -193,6 +193,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@Stickers](https://telegram.me/Stickers) – Official Telegram stickers bot.
 * [@StickerShirtsBot](https://t.me/StickerShirtsBot) – Turn any Telegram Sticker into a cool T-Shirt
 * [@StoreBot](https://telegram.me/StoreBot) – Telegram store bot.
+* [@stratidex_bot](https://t.me/stratidex_bot?start=s-awesome) – Trades Hyperliquid perps on crypto, stocks, indices and commodities from chat or its Mini App, with automatic wallet copy trading and no exchange API keys.
 * [@strsystems_bot](https://t.me/strsystems_bot) – Steward turns short-term rental operations into a system: every booking auto-creates a job for the cleaner/maintenance crew in their own language, closed only with photo proof.
 * [Subgate (@MostLikelyToProBot)](https://t.me/MostLikelyToProBot) – Members must join your channel before they can write in your group.
 * [SubRadar (@SubRadarAppBot)](https://t.me/SubRadarAppBot) – Mini App with a daily radar of free subscriptions and games, plus a no-bank subscription tracker.
