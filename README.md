@@ -306,6 +306,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@BotFather](https://telegram.me/botfather) – Official bot to create new bot accounts and manage your existing bots.
 * [BotFeather (@Shoporbbot)](https://t.me/Shoporbbot) – Telegram bot maker that deploys your bot to your own Cloudflare account, with a no-code Mini App editor.
 * [@botoid](https://t.me/botoid) – Telegram Developers chat (ru).
+* [BotSlots (@BotSlotsHostBot)](https://chator.space) – Runs a Python bot on a hosted slot from a web panel, with a free 128 MB slot in daily windows and live logs.
 * [@BotSupport](https://telegram.me/botsupport) – Official bot for platform support.
 * [FlowCastle](https://flowcastle.ai) – Visual flow builder for creating and managing Telegram bots, with an MCP server for AI agents.
 * [LivePair Bots](https://github.com/livepairai/livepair-bots) – Zero-dependency Node templates for AI image/video generation bots on Telegram, Discord, and n8n.
