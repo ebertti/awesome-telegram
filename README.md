@@ -448,6 +448,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [OpenPaw](https://github.com/daxaur/openpaw) – Open-source CLI tool (`npx pawmode`) with a built-in Telegram bridge to chat with Claude from your phone. Includes 38 skills covering email, calendar, Spotify, smart home, GitHub, Slack and more.
  * [OpenSparta](https://opensparta.com/en) – Telegram marketing workspace for managing accounts and proxies, researching relevant conversations, and coordinating engagement campaigns.
  * [paperclip-telegram](https://github.com/iosayin/paperclip-telegram) – Self-hosted bot that sends Paperclip AI agent approval cards and questions to a single Telegram chat and writes the answers from inline buttons back to Paperclip.
+ * [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) – Sends Docker container events to a Telegram chat with searchable tags for each host, image and container.
  * [Quill](https://github.com/shinycake/quill) – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
  * [rtg](https://github.com/bercly0b/rtg) – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
