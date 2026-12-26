@@ -505,6 +505,8 @@ Challenge your friends in MULTIPLAYER mode!
 
 ## Multi-platform Tools
 
+ * [Holder Sfera]
+(https://github.com/Tufajd/Holder-Sfera-Panel) - Local panel for Telegram accounts. Created for commercial and personal purposes. Termux support.
  * [AppStruct](https://appstruct.ai/telegram-mini-app-builder) – Visual builder for creating web apps and publishing them as Telegram Mini Apps, with mobile and desktop targets.
  * [Automata](https://github.com/ju-li/automata-mcp) – Self-hosted MCP server that lets AI agents read, search and send messages in the Telegram chats you pick.
  * [Cedric](https://meet-cedric.com) – AI teammate for Telegram, Slack and Discord groups (@meet_cedric_bot) who remembers what the team decided and does the follow-up work in connected apps.
