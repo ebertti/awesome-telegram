@@ -295,7 +295,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Petto (@PettoGameBot)](https://t.me/PettoGameBot?start=src_github) – Free tamagotchi-style virtual pet where you raise a kitten, puppy, hamster, bunny or chick, alone or as one shared pet in a group chat, in English, Russian and Ukrainian.
 * [Sapero (@sapero_game_bot)](https://sapero.games/en) – Minesweeper with no-guess boards and 1v1 races against other players, in the browser or as a Telegram Mini App.
 * [@SpyPartyProBot](https://t.me/SpyPartyProBot?start=botlist) – Find-the-spy game for 3–12 players in Telegram groups, with secret locations sent by private message.
-* [Stoop Breakout (@Nofunnyshxttv1bot)](https://t.me/Nofunnyshxttv1bot) — Arcade game bot for the NOFUNNYSHXTTV community.
+* [Stoop Breakout (@Nofunnyshxttv1bot)](https://t.me/Nofunnyshxttv1bot) – Arcade game bot for the NOFUNNYSHXTTV community.
 * [Together (@GameTogetherBot)](https://t.me/GameTogetherBot?start=src_awesome_telegram) – A question game for deeper conversations, played as a Mini App: everyone answers the same question in private, then all answers are revealed at once.
 * [@TrueMafiaBot](https://t.me/TrueMafiaBot) – Play Mafia in Telegram groups.
 * [@TruthDareFriendsBot](https://t.me/TruthDareFriendsBot) – Truth or Dare for your own group chat, with each truth or dare sent to the chosen player by private message.
