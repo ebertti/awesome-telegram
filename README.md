@@ -287,7 +287,6 @@ In all inline bots, you need to enter @botname, type words and wait for response
 * [@minegame_bot](https://telegram.me/minegame_bot) – Play classic puzzle game directly in your messenger. The first visual interactive game bot.
 * [@mytetrisbot](https://telegram.me/mytetrisbot) – Tetris reborn! Create horizontal lines of ten and get points.
 Challenge your friends in MULTIPLAYER mode!
-* [Stoop Breakout (@Nofunnyshxttv1bot)](https://t.me/Nofunnyshxttv1bot) – Arcade game bot with giveaways, games, and discount codes for the NOFUNNYSHXTTV community.
 * [@andys_tic_tac_toe_bot](https://t.me/andys_tic_tac_toe_bot) – [Open source](https://github.com/Zhivch1k/AndysTicTacToe) tic-tac-toe game! Play versus bot or your friend using one device.
 * [@CharadesPartyBot](https://t.me/CharadesPartyBot) – Charades for group chats, where one player explains a secret word and the first correct guess leads the next round.
 * [@DefendTheCastle](https://telegram.me/DefendTheCastle) – Defend your castle and battle with other players.
@@ -296,6 +295,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Petto (@PettoGameBot)](https://t.me/PettoGameBot?start=src_github) – Free tamagotchi-style virtual pet where you raise a kitten, puppy, hamster, bunny or chick, alone or as one shared pet in a group chat, in English, Russian and Ukrainian.
 * [Sapero (@sapero_game_bot)](https://sapero.games/en) – Minesweeper with no-guess boards and 1v1 races against other players, in the browser or as a Telegram Mini App.
 * [@SpyPartyProBot](https://t.me/SpyPartyProBot?start=botlist) – Find-the-spy game for 3–12 players in Telegram groups, with secret locations sent by private message.
+* [Stoop Breakout (@Nofunnyshxttv1bot)](https://t.me/Nofunnyshxttv1bot) — Arcade game bot for the NOFUNNYSHXTTV community.
 * [Together (@GameTogetherBot)](https://t.me/GameTogetherBot?start=src_awesome_telegram) – A question game for deeper conversations, played as a Mini App: everyone answers the same question in private, then all answers are revealed at once.
 * [@TrueMafiaBot](https://t.me/TrueMafiaBot) – Play Mafia in Telegram groups.
 * [@TruthDareFriendsBot](https://t.me/TruthDareFriendsBot) – Truth or Dare for your own group chat, with each truth or dare sent to the chosen player by private message.
