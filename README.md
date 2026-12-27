@@ -197,7 +197,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [Subgate (@MostLikelyToProBot)](https://t.me/MostLikelyToProBot) – Members must join your channel before they can write in your group.
 * [SubRadar (@SubRadarAppBot)](https://t.me/SubRadarAppBot) – Mini App with a daily radar of free subscriptions and games, plus a no-bank subscription tracker.
 * [@SUCH](https://t.me/such) – feedback and support bot builder for channel admins, bot developers, business owners, and community managers.
-* [Sunflower Stats (@SunStatsApp)](https://t.me/SunStatsApp) – Free Telegram group statistics bot and Mini App with unlimited history, activity charts over custom photo/GIF/video backgrounds, 7x24 heatmaps, streaks, reply graphs, Wrapped recaps, and owner-only inactive cleanup. [Website](https://sunstats.app/en).
+* [Sunflower Stats (@SunStatsApp)](https://t.me/SunStatsApp) – Group statistics bot and Mini App with full history, activity charts, heatmaps, recaps and inactive cleanup.
 * [@TagEveryone_TheBot](https://t.me/TagEveryone_TheBot) –  is an [Open Source](https://github.com/Matt0550/TagEveryoneTelegramBot) Telegram bot that lets users mention all group members with /everyone﻿ or @all﻿, similar to Discord mentions. Members opt in via /in﻿, but new users are now added automatically.
 * [@TechCrunchBot](https://telegram.me/TechCrunchBot) – Official TechCrunch technology news bot.
 * [Telegram Delay Channel Cloner](https://github.com/GeiserX/telegram-delay-channel-cloner) – Self-hosted bot that re-broadcasts messages from one of your own channels to another after a configurable delay (requires bot admin rights on both source and target channels).
