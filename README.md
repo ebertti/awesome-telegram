@@ -463,6 +463,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [paperclip-telegram](https://github.com/iosayin/paperclip-telegram) – Self-hosted bot that sends Paperclip AI agent approval cards and questions to a single Telegram chat and writes the answers from inline buttons back to Paperclip.
  * [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) – Sends Docker container events to a Telegram chat with searchable tags for each host, image and container.
  * [Quill](https://github.com/shinycake/quill) – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
+ * [RAMIZ Telegram Chat ID Finder](https://ramizugc.com/en/telegram-chat-id) – Browser page that finds the chat ID and topic ID of your bot's chats.
  * [rtg](https://github.com/bercly0b/rtg) – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
  * [SocialTracker](https://github.com/morgunovtech/social-tracker-bot) – Self-hosted bot that tracks your social media audience and warns about account hijack signs.
