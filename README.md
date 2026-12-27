@@ -225,6 +225,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@voice_translator_bot](https://t.me/voice_translator_bot) – bot for translating voice messages into other languages (speech-to-speech).
 * [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) bot that turns voice messages and audio files into text, in private chats and in groups.
 * [@w3radar_bot](https://t.me/w3radar_bot) – Free valuation of any Telegram gift or username from public Fragment data, with floor-price alerts.
+* [@WalletBellBot](https://t.me/WalletBellBot) – Messages you when a Solana wallet buys, sells or swaps a token, and imports wallet lists from other trackers.
 * [@WalletWatcherAlertsBot](https://t.me/WalletWatcherAlertsBot) – Sends you a Telegram message whenever a crypto wallet you watch receives or sends funds.
 * [@watch_satellite_tv_bot](https://t.me/watch_satellite_tv_bot) – Free open-source bot to watch 20,000+ live satellite TV channels from 185+ countries inside Telegram, no dish required.
 * [@watchdog_robot](https://t.me/watchdog_robot) – bot to delete links, stickers, GIFs, video, photo and other types of messages in chat
