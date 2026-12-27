@@ -308,6 +308,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [BotFeather (@Shoporbbot)](https://t.me/Shoporbbot) – Telegram bot maker that deploys your bot to your own Cloudflare account, with a no-code Mini App editor.
 * [@botoid](https://t.me/botoid) – Telegram Developers chat (ru).
 * [@BotSupport](https://telegram.me/botsupport) – Official bot for platform support.
+* [Deployka](https://deployka.dev/en/telegram-bot-hosting) – Managed hosting for Telegram bots built from a ZIP or GitHub repo.
 * [FlowCastle](https://flowcastle.ai) – Visual flow builder for creating and managing Telegram bots, with an MCP server for AI agents.
 * [LivePair Bots](https://github.com/livepairai/livepair-bots) – Zero-dependency Node templates for AI image/video generation bots on Telegram, Discord, and n8n.
 * [Livops](https://livops.dev/en/hosting/telegram-bot) – Hosting for Telegram bots deployed from a GitHub repo or Docker image.
