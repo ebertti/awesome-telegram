@@ -529,6 +529,8 @@ Challenge your friends in MULTIPLAYER mode!
  * [Echoly](https://echoly.2cstudio.app/telegram-scheduler) – Schedules posts to Telegram channels and other social platforms, with an approval queue and an MCP server for AI agents.
  * [feedwire](https://github.com/arynull/feedwire) – Open-source, stdlib-only Python CLI that forwards new RSS/Atom items to Telegram and Discord, with deduplication so nothing posts twice.
  * [Fix42 Sticker Converter](https://fix42.com/tools/sticker-converter/) – Free web tool that converts video and GIF files into Telegram WebM video stickers and Discord APNG stickers within each platform's size and length limits.
+* [Holder Sfera]
+(https://github.com/Tufajd/Holder-Sfera-Panel) - Local panel for Telegram accounts. Created for commercial and personal purposes. Termux support.
  * [Handles API](https://handlesapi.com/telegram-api) – REST API that returns public Telegram channel and group data as JSON, including subscriber counts, views and reach, alongside eight other social platforms.
  * [Juncts](https://juncts.com) – Browser inbox that brings Telegram, WhatsApp, LinkedIn, X and Instagram messages into one view, with an MCP server for AI assistants.
  * [kwant](https://kwant.si) – Open-source, self-hosted team of AI bots in one Rust binary that you can chat with and approve risky steps from in Telegram.
