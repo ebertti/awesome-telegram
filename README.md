@@ -306,6 +306,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Sapero (@sapero_game_bot)](https://sapero.games/en) – Minesweeper with no-guess boards and 1v1 races against other players, in the browser or as a Telegram Mini App.
 * [@shashki_v_chate_bot](https://t.me/shashki_v_chate_bot/play?startapp=src_awesome) – Checkers as a Mini App: play against the bot or with a friend by link, in 9 languages.
 * [@SpyPartyProBot](https://t.me/SpyPartyProBot?start=botlist) – Find-the-spy game for 3–12 players in Telegram groups, with secret locations sent by private message.
+* [Stoop Breakout (@Nofunnyshxttv1bot)](https://t.me/Nofunnyshxttv1bot) – Arcade game bot for the NOFUNNYSHXTTV community.
 * [Together (@GameTogetherBot)](https://t.me/GameTogetherBot?start=src_awesome_telegram) – A question game for deeper conversations, played as a Mini App: everyone answers the same question in private, then all answers are revealed at once.
 * [@TrueMafiaBot](https://t.me/TrueMafiaBot) – Play Mafia in Telegram groups.
 * [@TruthDareFriendsBot](https://t.me/TruthDareFriendsBot) – Truth or Dare for your own group chat, with each truth or dare sent to the chosen player by private message.
