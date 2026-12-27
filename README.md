@@ -423,6 +423,7 @@ Challenge your friends in MULTIPLAYER mode!
 
 ## Tools
 
+ * [2ixgram](https://nwmms8609-dot.github.io/zixgram/) – Unofficial Android Telegram client with a liquid-glass interface, download manager and AI chat summaries.
  * [AdminHub](https://adminhub.tools) – No-code platform that turns a Telegram channel into a business: Mini App storefront, paid subscriptions, courses and AI customer support.
  * [Adsun](https://adsun.io) – Ad network for Telegram Mini Apps, bots and channels: rewarded, interstitial and task ads with a JavaScript SDK and USDT payouts ([examples](https://github.com/Adsuner/adsun-telegram-sdk)).
  * [AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/) – Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login.
@@ -502,7 +503,6 @@ Challenge your friends in MULTIPLAYER mode!
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
- * [2ixgram](https://nwmms8609-dot.github.io/zixgram/) – Unofficial Android Telegram client with a liquid-glass interface, download manager, hidden chats, and Zix AI for summarizing and translating chats.
 
 ## Multi-platform Tools
 
