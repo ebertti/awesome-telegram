@@ -210,6 +210,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) – Self-hosted bot on Cloudflare Workers that checks a Solana or EVM token for honeypot flags, taxes, owner powers, holder concentration and liquidity lock before you buy, and can then watch it and alert the chat if the liquidity is pulled.
 * [@tempmail_hub_bot](https://t.me/tempmail_hub_bot) – Temporary email inside Telegram: create a disposable address and get emails and confirmation codes right in the chat, no sign-up, inbox lives up to 7 days.
 * [@TermiGram_Robot](https://t.me/TermiGram_Robot) – SSH terminal and SFTP file manager in a Telegram Mini App for externally reachable servers, with a permanent free tier.
+* [tg-media-bot](https://github.com/antlis/tg-media-bot) – Self-hosted Rust bot that downloads video and audio from YouTube, TikTok, Instagram, X and other sites.
 * [@TheCabalBuyBot](https://t.me/TheCabalBuyBot) – Tracks token calls in crypto groups with buy alerts, call cards and public caller hit rates on [The Cabal](https://thecabal.app).
 * [@ThePromptIndexBot](https://t.me/ThePromptIndexBot) – Mini App for searching 3,000+ AI prompts for ChatGPT, Claude, Gemini and Midjourney, filling in the blanks and sharing them to any chat.
 * [@TheZeusBuybot](https://t.me/TheZeusBuybot) – Crypto buy alerts for token groups that name each buyer, with a live trending channel.
