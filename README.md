@@ -563,6 +563,7 @@ _waiting_
 * [Coding at Night](https://t.me/codingatnight) – Daily news, articles & tools pertaining to programming and technology.
 * [Crawlbench](https://t.me/crawlbench) – Channel for Facebook Marketplace buyers and resellers with listing price checks and flipping tips from the Crawlbench team.
 * [Daily Crypto & Web3 News](https://t.me/CryptoWeb3NewsDaily) – Daily digest of crypto, Web3 and DeFi news: BTC, ETH, altcoins, ETF flows, regulation and market analysis.
+* [Dan Okhlopkov](https://t.me/danokhlopkov) – Russian-language notes on AI agents, vibe coding and the Telegram bot ecosystem.
 * [Dissonance.fi](https://t.me/dissonance_fi) – Real-time alerts when the same event is priced differently on Kalshi, Polymarket and other prediction markets, after fees and order-book depth.
 * [Elixir Formula](https://t.me/elixir_formula) – Telegram channel for elixir developers and other people who interested in Elixir-lang.
 * [Engineer Addict](https://t.me/EngineerAddict) – Channel for those who interested in electronics and engineering.
@@ -583,7 +584,6 @@ _waiting_
 * [The Devs](https://t.me/thedevs) – The Devs community on Telegram.
 * [travelpics](https://telegram.me/travelpics) – Best photos from all over the world.
 * [WorldChannels](https://telegram.me/WorldChannels) – World catalog of Telegram Channels and Bots.
-* [Dan Okhlopkov](https://t.me/danokhlopkov) – Russian-language notes on AI agents, vibe coding and the Telegram bot ecosystem.
 
 ## Bot Stores
 
