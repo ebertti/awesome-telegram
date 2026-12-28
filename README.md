@@ -476,6 +476,7 @@ _waiting_
 * [HistoryInPictures](https://telegram.me/HistoryInPictures) – If you want to understand today, you have to search yesterday.
 * [Kubernative](https://t.me/kubernative) – News, tools, and articles about Kubernetes and other cloud native projects for DevOps & SRE engineers.
 * [linuxgram](https://telegram.me/linuxgram) – News and information from linux world.
+* [NexusAI](https://t.me/wzrjjl) – Chinese channel with verified ChatGPT & Claude subscription prices, AI free-tier quota expiry alerts and payment troubleshooting.
 * [Opensource Findings](https://t.me/opensource_findings) – Links and concise reviews on open-source tools, news, and talks about language-design, trends and fundamentals.
 * [Raycast New Extensions](https://t.me/raycast_new_extensions) – Automated feed with recently added extensions from the Raycast Store
 * [salvadordali1](https://telegram.me/salvadordali1) – Great artists, Great works daily update.
