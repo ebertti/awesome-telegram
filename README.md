@@ -135,6 +135,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@JSONiceBot](https://t.me/JSONiceBot) – Interactively view Telegram message data as JSON and explore custom JSON files.
 * [@kaczyn_bot](https://t.me/kaczyn_bot) – Universal media downloader: send a link from YouTube, TikTok, Instagram, X, VK, Facebook, Pinterest and 15+ other services, get the video, photo album or MP3 back — no watermarks, no sign-up.
 * [@KillerBgBot](https://t.me/KillerBgBot) – Background Removal Bot with Bulk Upload Support and No Loss of Quality.
+* [@kripto_nobetci_bot](https://t.me/kripto_nobetci_bot) – Crypto price alerts in Turkish and 11 other languages: target price, 24h percent move and new listing alerts across 8 exchanges including Binance and BtcTurk, plus DEX tokens by contract address. Free tier: 3 coins and 30 alerts.
 * [@LimzoRobot](https://t.me/LimzoRobot?start=awesome_telegram) – Free anti-spam and moderation bot for groups with newcomer captcha and link scanning, plus member stats and levels.
 * [@lunka_vpn_bot](https://t.me/lunka_vpn_bot) – Subscription VPN you buy and set up right in Telegram: one link for up to five devices (in Russian).
 * [@m00dbot](https://t.me/m00dbot) – [Open Source](https://github.com/dizballanze/m00dbot) bot for self-testing of anxiety and depression.
