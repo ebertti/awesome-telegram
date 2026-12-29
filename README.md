@@ -436,6 +436,9 @@ Challenge your friends in MULTIPLAYER mode!
 #### FreePascal
   * [fp-telegram](https://github.com/Al-Muhandis/fp-telegram) – FreePascal wrapper for Telegram's bot API
 
+#### Blood
+  * [bloodgram](https://github.com/BlindMaster24/bloodgram) - Typed Telegram Bot API 10.5 framework for Blood with dispatcher, FSM, polling and webhooks.
+
 #### Example by Telegram
 
 [https://core.telegram.org/bots/samples](https://core.telegram.org/bots/samples)
