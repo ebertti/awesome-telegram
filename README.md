@@ -141,6 +141,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [Manolo Bot](https://github.com/cccaballero/manolo_bot) – Self-hosted Telegram AI chat bot and Python library with an LLM agent loop, MCP tools, RAG and support for OpenAI, Gemini or local models.
 * [Media Downloader Bot](https://github.com/Mazonia/media-downloader-bot) – Self-hosted Telegram bot for downloading user-authorized social media videos and audio with an intelligent 100MB pre-download size guard.
 * [@MediaCleanSave_bot](https://t.me/MediaCleanSave_bot?start=awesome) – Downloads TikTok and Instagram videos by link with hidden metadata removed and a short report of what was removed, free, files up to 50 MB.
+* [@meetcal_bot](https://t.me/meetcal_bot) – Booking links for Telegram: guests pick a free time in Telegram or a browser, and the meeting lands in Google Calendar with a Meet or Zoom link.
 * [@miao6bot](https://t.me/miao6bot) – Miaosou, a Chinese-language search bot for finding public Telegram channels, groups, and posts ([website](https://miao6bot.cc/)).
 * [@MiddlemanBot](https://t.me/MiddlemanBot) – [Open Source](https://github.com/n1try/telegram-middleman-bot) - Message broker bot to translate HTTP calls into Telegram messages.
 * [@mitupbot](https://t.me/mitupbot?start=src_awesome) – [Open Source](https://gitlab.com/meetupbot/mitup-telegram-bot) bot to organize events and meetups in your groups with RSVPs and timezone-aware reminders, without joining the chat.
