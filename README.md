@@ -445,6 +445,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [AdminHub](https://adminhub.tools) – No-code platform that turns a Telegram channel into a business: Mini App storefront, paid subscriptions, courses and AI customer support.
  * [Adsun](https://adsun.io) – Ad network for Telegram Mini Apps, bots and channels: rewarded, interstitial and task ads with a JavaScript SDK and USDT payouts ([examples](https://github.com/Adsuner/adsun-telegram-sdk)).
  * [AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/) – Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login.
+ * [AirlinesVPN Telegram Proxy](https://tg.airlinesvpn.com/proxy/?utm_source=github&utm_medium=referral&utm_campaign=free-ebertti) – Free MTProto proxy for Telegram with a connection link, QR code and setup instructions in Russian.
  * [ALinkgram](https://alinkgram.com) – Unofficial, closed-source third-party Telegram client for iPhone with two-level Saved Messages folders, NAS storage over WebDAV or SMB, and group spam filtering.
  * [Apps Father](https://apps-father.com) – AI no-code builder that turns a plain-text description into a full Telegram Mini App with built-in Telegram Stars and TON payments.
  * [BanOnExit](https://github.com/BotMaven/BanOnExit) – Automatically ban users who join and leave your Telegram groups or channels within a configurable time frame
