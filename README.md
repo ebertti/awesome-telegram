@@ -436,6 +436,9 @@ Challenge your friends in MULTIPLAYER mode!
 #### FreePascal
   * [fp-telegram](https://github.com/Al-Muhandis/fp-telegram) – FreePascal wrapper for Telegram's bot API
 
+#### Blood
+  * [bloodmt](https://github.com/BlindMaster24/bloodmt) - MTProto 2.0 client framework for Blood with TL codecs, cryptography, authentication, transports and updates.
+
 #### Example by Telegram
 
 [https://core.telegram.org/bots/samples](https://core.telegram.org/bots/samples)
