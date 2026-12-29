@@ -466,6 +466,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Maltego Telegram](https://github.com/vognik/maltego-telegram) – Rich Set of Entities & Transforms for OSINT on Telegram with Maltego
  * [Mastros](https://www.mastros.online/telegram-scraper) – Chrome extension that exports Telegram Web members, messages, contacts, and media to CSV, JSON, or JSONL, processed locally in your browser.
  * [mtproto-manager](https://github.com/vdistortion/mtproto-web-proxy-manager) – Bash CLI for managing Docker-based Telegram MTProxy and WEB proxies with multi-user support and FakeTLS.
+ * [Navo Messenger](https://www.navo.im/) – Unofficial Telegram client that lets you switch accounts and turn on automatic translation for individual chats.
  * [nuxt-telegram-auth](https://github.com/halitsever/nuxt-telegram-auth) – Nuxt module for Telegram Login with a popup button or OpenID Connect redirect, verified on the server and stored in a sealed session cookie.
  * [OKKKI](https://okkki.net/en) – No-code builder that turns your Telegram bot into a store with a Mini App storefront and order dashboard.
  * [OpenPaw](https://github.com/daxaur/openpaw) – Open-source CLI tool (`npx pawmode`) with a built-in Telegram bridge to chat with Claude from your phone. Includes 38 skills covering email, calendar, Spotify, smart home, GitHub, Slack and more.
