@@ -145,6 +145,8 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@MiddlemanBot](https://t.me/MiddlemanBot) – [Open Source](https://github.com/n1try/telegram-middleman-bot) - Message broker bot to translate HTTP calls into Telegram messages.
 * [@mitupbot](https://t.me/mitupbot?start=src_awesome) – [Open Source](https://gitlab.com/meetupbot/mitup-telegram-bot) bot to organize events and meetups in your groups with RSVPs and timezone-aware reminders, without joining the chat.
 * [MoniPayBot](https://t.me/monipaybot) – Gasless stablecoin payments, tipping, and gated access subscription management on Telegram. Send USDC, USDT, or USDT0 to any @username across Base, BSC, Celo, Ink, and Solana. Non-custodial.
+* [@ModerniBoxBot](https://t.me/ModerniBoxBot) – No-code platform that turns any Telegram bot into an AI-powered customer support desk & multi-agent Topics CRM (BYOK AI, Voice-to-Text, Web Archive Portal, CSAT & SLA).
+* [@ModerniGitBot](https://t.me/ModerniGitBot) – Bilingual (EN/HE) GitHub downloader bot for repositories, specific folders, single files, release assets, release watch alerts & encrypted BYOT private repos.
 * [@mono_me_bot](https://t.me/mono_me_bot) – AI photo studio that turns a photo into a face-preserving portrait from style presets, plus photo-to-video and photo restoration.
 * [Movie Bot](https://github.com/Parsafarnia99/movie-tracker-telegram-bot) – Self-hosted Python bot for tracking movies and TV series, importing IMDb CSVs and getting personalized recommendations.
 * [@movie_adviser_bot](https://telegram.me/movie_adviser_bot) – Advises best rated movie everyday.
