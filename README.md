@@ -479,6 +479,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [SocialTracker](https://github.com/morgunovtech/social-tracker-bot) – Self-hosted bot that tracks your social media audience and warns about account hijack signs.
  * [Summarix](https://github.com/AndreySukhanov/summarix-telegram) – Self-hosted bot that reads the channels you follow and sends one daily AI digest with links to every post.
  * [SVG to TGS](https://svgtotgs.com) – Browser-based SVG animation editor and TGS exporter for Telegram animated stickers and custom emoji.
+ * [Tapply](https://tapply.pro/telegram-mini-app-builder/) – No-code Telegram Mini App builder with editable templates for bookings, catalogs, and lead forms.
  * [TeleBotBuilder](https://telebotbuilder.com) – No-code visual builder for Telegram bots on web and Android, with an AI builder, templates, broadcasts, live chat and Telegram Stars payments.
  * [Telebrief](https://github.com/belaytzev/Telebrief) – Self-hosted daily AI digests of your Telegram channels and groups delivered by your own bot, with OpenAI, Anthropic or local Ollama and an MCP endpoint for AI agents.
  * [TeleCrow](https://telecrow.com) – No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery.
@@ -532,7 +533,6 @@ Challenge your friends in MULTIPLAYER mode!
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [Web Monitor Alert Bot](https://github.com/ErnestKostevich/web-monitor-alert-bot) – Self-hosted aiogram v3 and SQLite Telegram bot for monitoring web pages, JSON prices, and RSS feeds with instant alerts.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
- * [Tapply](https://tapply.pro/telegram-mini-app-builder/) – No-code Telegram Mini App builder with editable templates for bookings, catalogs, and lead forms.
 
 ## Multi-platform Tools
 
