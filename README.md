@@ -253,6 +253,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@YourAriaBot](https://t.me/YourAriaBot) – Premium AI personal assistant with personality. Warm, sharp, and playful. 20 free msgs, 300 Stars/mo (~\$3). Privacy-first (RAM-only conversations).
 * [@zodiac_bot](https://telegram.me/zodiac_bot) – Bot shows your horoscope.
 * [@ZorgeDeal_Bot](https://t.me/ZorgeDeal_Bot?start=cat_awesometelegram) – Shows messages your Telegram contacts delete or edit, starting from the moment you connect it via Business chatbots.
+* [@portproof_agent](https://t.me/portproof_agent) – Shop for mobile 4G/5G and residential proxy traffic by the GB: pay by card or crypto and get HTTP or SOCKS5 lines in the chat.
 
 ### Inline Bots
 In all inline bots, you need to enter @botname, type words and wait for response (~1 second)
