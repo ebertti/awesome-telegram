@@ -334,6 +334,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Telegram AI Bot Lite](https://github.com/nimaai1528/telegram-ai-bot-lite) – Zero-dependency Netlify Functions template for a Gemini AI chat bot with automatic Groq fallback, MIT.
 * [Telegram AI Bot RU/KZ Starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter) – Open-source aiogram 3 starter bot for AI chat with Russian and Kazakh UI.
 * [Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui) – Agent skill for Claude Code, Codex, Cursor and other coding agents that designs bot messages, keyboards, buttons, navigation and streaming AI replies, updated with every new Bot API release.
+* [Telegram Business Archive](https://github.com/sneetkin-cmyk/telegram-business-archive) – Open guide to what a bot connected to a personal account receives, with a standard-library Python example that keeps deleted and edited messages.
 * [Telegram Mini App Offerwall](https://github.com/moonetix/telegram-mini-app-offerwall) – Node.js Mini App server that validates initData, signs Moonetix offerwall links and credits coins from verified postbacks, with no npm dependencies.
 * [Telegram Stars Bot Boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) – Zero-dependency Cloudflare Workers + D1 template for a bot that sells subscriptions for Telegram Stars: invoices, pre-checkout checks, idempotent crediting and refunds.
 * [telegym](https://github.com/kolomiichenko/telegym) – Load-test any Telegram bot with a drop-in Bot API mock and k6 virtual users.
