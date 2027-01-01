@@ -488,7 +488,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Telegram Client API Swagger](https://fedorabakumets.github.io/mtproto-swagger/index-en.html) – Interactive MTProto method reference with in-browser requests and OpenAPI JSON in 15 languages.
  * [Telegram Media Downloader](https://github.com/rfsbraz/telegram-downloader) – Self-hosted daemon that automatically downloads media from Telegram channels, groups, and forum topics.
  * [Telegram Notify MCP](https://github.com/ParthJadhav/telegram-notify-mcp) – Lets AI agents send progress updates, photos and documents to a Telegram user through a bot.
- * [Telegram Paid Post Checker](https://sedaads.com/en/telegram-paid-post-checker/) – Free browser tool that turns a channel's subscriber count, recent post views and quoted ad price into CPM and an estimated cost per click, and lists view patterns to ask the admin about.
+  * [Telegram Paid Post Checker](https://sedaads.com/en/telegram-paid-post-checker/) – Browser tool that estimates the CPM and cost per click of a Telegram ad post.
  * [Telegram Premium Price Widget](https://github.com/alanimanwe/telegram-premium-price-widget) – Embeddable widget that shows today's Telegram Premium and Stars prices in Iranian toman for websites and blogs.
  * [Telegram Quick Search](https://github.com/tg-search-labs/telegram-quick-search) – Open-source Chromium extension and userscript that turns selected text on any webpage into an instant Telegram search deep link.
  * [Telegram-Archive](https://github.com/GeiserX/Telegram-Archive) – Self-hosted backup of a Telegram account's chats and media that keeps edits and deleted messages, with a local web viewer to read and search them.
