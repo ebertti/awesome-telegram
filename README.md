@@ -593,6 +593,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
  * [Tivrin Job Alerts Bot](https://github.com/Tivrin/tivrin-job-alerts-bot) – Open-source, zero-dependency bot for Telegram, Discord, Slack, and webhooks that posts direct-employer job alerts from public RSS/JSON feeds and Streamable HTTP MCP.
  * [write-like-me](https://github.com/schmidtjanphilipp96-lang/write-like-me) – Open-source Claude Code plugin that learns how you text from your own Telegram or WhatsApp chat export and drafts messages in your voice, with a blind test against your real replies.
+ * [OpenClaw Easy](https://github.com/openclaw-easy/openclaw-easy-desktop) – Desktop installer for OpenClaw, enabling no-code AI bot deployments across Telegram, WhatsApp, Slack, Discord, LINE, and Feishu.
 
 ## Skills
 
