@@ -398,7 +398,8 @@ Challenge your friends in MULTIPLAYER mode!
  * [node-telegram-bot](https://github.com/depoio/node-telegram-bot) – Client wrapper for Telegram Bot API (Under heavy development)
  * [node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) – Telegram Bot API for Node.js
  * [Telegraf](https://github.com/telegraf/telegraf) – Telegram bot framework (JavaScript, Typescript, Node.js)
- * [telegram-links](https://github.com/siteboss777-lgtm/telegram-links) – Builds and validates every t.me and tg:// link format Telegram documents — bot deep links, Mini App, share, phone, public and private posts — with zero dependencies and no network calls.
+ * [telegram-initdata](https://github.com/vpscrypt/telegram-initdata) – Zero-dependency validation of Telegram Mini App initData (HMAC-SHA256 and token-free Ed25519) for Cloudflare Workers, Node, Deno and Bun.
+* [telegram-links](https://github.com/siteboss777-lgtm/telegram-links) – Builds and validates every t.me and tg:// link format Telegram documents — bot deep links, Mini App, share, phone, public and private posts — with zero dependencies and no network calls.
  * [telegram.link](https://github.com/enricostara/telegram.link) – Telegram API library (JavaScript, Node.js)
  * [tg-rich-messages](https://github.com/vdistortion/tg-rich-messages) – Platform-independent TypeScript builder for Telegram Rich Messages (HTML mode). Zero dependencies, fully typed, tree-shakeable.
 
