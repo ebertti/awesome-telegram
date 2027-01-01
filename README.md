@@ -220,6 +220,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@TermiGram_Robot](https://t.me/TermiGram_Robot) – SSH terminal and SFTP file manager in a Telegram Mini App for externally reachable servers, with a permanent free tier.
 * [tg-media-bot](https://github.com/antlis/tg-media-bot) – Self-hosted Rust bot that downloads video and audio from YouTube, TikTok, Instagram, X and other sites.
 * [@TheCabalBuyBot](https://t.me/TheCabalBuyBot) – Tracks token calls in crypto groups with buy alerts, call cards and public caller hit rates on [The Cabal](https://thecabal.app).
+* [@TheNoteAppBot](https://t.me/TheNoteAppBot) – Saves forwarded Telegram posts and quick notes to TheNote.app.
 * [@ThePromptIndexBot](https://t.me/ThePromptIndexBot) – Mini App for searching 3,000+ AI prompts for ChatGPT, Claude, Gemini and Midjourney, filling in the blanks and sharing them to any chat.
 * [@TheZeusBuybot](https://t.me/TheZeusBuybot) – Crypto buy alerts for token groups that name each buyer, with a live trending channel.
 * [@TickMyPriceBot](https://t.me/TickMyPriceBot?start=awesome) – Crypto price alerts: set a coin and a target level, and get pinged when the market crosses it, plus live prices and charts. Free tier, one-time 150 Stars Pro upgrade, Mini App included.
