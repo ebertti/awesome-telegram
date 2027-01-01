@@ -590,6 +590,7 @@ _waiting_
 * [@javascript_ru](https://t.me/javascript_ru) – Talking about Javascript
 * [@macOS_ru](https://telegram.me/macOS_ru) – Discussion about macOS (russian)
 * [@nanocurrency](https://t.me/nanocurrency) – Official English chat of the Nano (XNO) community, about a feeless digital currency.
+* [@ohld_chat](https://t.me/ohld_chat) – Russian-language chat of AI coding agent users (Claude Code, Codex, MCP and skills).
 * [@pythontelegrambotgroup](https://telegram.me/pythontelegrambotgroup) – Official group for discussions around python-telegram-bot library.
 * [The Devs Group](https://thedevs.network/) – A network of groups for developers and programmers.
 
