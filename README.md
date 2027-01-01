@@ -470,6 +470,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [LinkDownloaderBotForGroups](https://github.com/Avazbek22/LinkDownloaderBotForGroups) – Self-hosted bot that turns supported video links into native Telegram posts for content that users are authorized to download and share.
  * [Maltego Telegram](https://github.com/vognik/maltego-telegram) – Rich Set of Entities & Transforms for OSINT on Telegram with Maltego
  * [Mastros](https://www.mastros.online/telegram-scraper) – Chrome extension that exports Telegram Web members, messages, contacts, and media to CSV, JSON, or JSONL, processed locally in your browser.
+ * [mtproto-faketls-tools](https://github.com/brigadirfound/mtproto-faketls-tools) – Zero-dependency Node.js parser, validator and generator for Telegram MTProto FakeTLS proxy links.
  * [mtproto-manager](https://github.com/vdistortion/mtproto-web-proxy-manager) – Bash CLI for managing Docker-based Telegram MTProxy and WEB proxies with multi-user support and FakeTLS.
  * [nuxt-telegram-auth](https://github.com/halitsever/nuxt-telegram-auth) – Nuxt module for Telegram Login with a popup button or OpenID Connect redirect, verified on the server and stored in a sealed session cookie.
  * [OKKKI](https://okkki.net/en) – No-code builder that turns your Telegram bot into a store with a Mini App storefront and order dashboard.
