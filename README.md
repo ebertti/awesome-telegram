@@ -225,7 +225,8 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@SUCH](https://t.me/such) – feedback and support bot builder for channel admins, bot developers, business owners, and community managers.
 * [Sunflower Stats (@SunStatsApp)](https://t.me/SunStatsApp) – Group statistics bot and Mini App with full history, activity charts, heatmaps, recaps and inactive cleanup.
 * [@TagEveryone_TheBot](https://t.me/TagEveryone_TheBot) –  is an [Open Source](https://github.com/Matt0550/TagEveryoneTelegramBot) Telegram bot that lets users mention all group members with /everyone﻿ or @all﻿, similar to Discord mentions. Members opt in via /in﻿, but new users are now added automatically.
-* [@TechCrunchBot](https://telegram.me/TechCrunchBot) – Official TechCrunch technology news bot.
+* [@TechCrunchBot](https://telegram.me/TechCrunchBot)
+* [@TeleFindrBot](https://t.me/TeleFindrBot?start=awesome) – Multilingual Telegram search bot for active channels, groups and cloud links (TeraBox/Drive/MEGA) in 6 languages, with `/check` fake-subscriber audits, Solana/EVM token first-caller tracing, and in-group `/s` search ([website](https://telefindr.com)). – Official TechCrunch technology news bot.
 * [Telegram Delay Channel Cloner](https://github.com/GeiserX/telegram-delay-channel-cloner) – Self-hosted bot that re-broadcasts messages from one of your own channels to another after a configurable delay (requires bot admin rights on both source and target channels).
 * [Telegram Guard](https://github.com/devharborhq/telegram-guard) – Open-source, self-hosted anti-spam bot for groups with join verification, flood protection and link scanning.
 * [Telegram Rug Checker](https://github.com/Balance0014/telegram-rug-checker) – Self-hosted bot on Cloudflare Workers that checks a Solana or EVM token for honeypot flags, taxes, owner powers, holder concentration and liquidity lock before you buy, and can then watch it and alert the chat if the liquidity is pulled.
@@ -688,7 +689,8 @@ _waiting_
 * [QuSou](https://qusou.app/) – Search engine for public Telegram channels and posts in Chinese and other languages.
 * [statiko.io](https://statiko.io/) – Telegram public channel analytics and directory platform. Continuously monitors post editing and deletion, provides detailed statistics and insights for channels.
 * [TDirectory](https://tdirectory.me/) – Search popular Telegram Channels, Groups and Bots
-* [Teleboard](https://telegram.exposed) – Directory of active public groups by topic and language, ranked by measured activity; silent groups are retired.
+* [Teleboard](https://telegram.exposed)
+* [TeleFindr](https://telefindr.com/) – Multilingual search engine and directory of active public Telegram channels, groups and cloud files (EN/RU/AR/ES/PT/FA), with `/check` fake-subscriber view-rate audits, Solana/EVM contract first-caller tracing, a public JSON search API, and an [open-source MCP server](https://github.com/clarkai966/telefindr-telegram-mcp). – Directory of active public groups by topic and language, ranked by measured activity; silent groups are retired.
 * [Telegram Grupos](https://www.telegram-grupos.com/) – Brazilian directory of verified Telegram groups, channels and bots, organized by category and city (PT/EN/ES).
 * [TelegramRadar](https://www.telegramradar.com/en) – Multilingual directory of 22,000+ Telegram channels and groups and 2,600+ bots, with categories and rankings in 11 languages.
 * [Telemoon](https://telemoon.app/) – Telegram channel statistics with subscriber history, views per post, mentions and a bot catalog.
