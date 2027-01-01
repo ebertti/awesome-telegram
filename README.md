@@ -477,6 +477,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/) – Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login.
  * [ALinkgram](https://alinkgram.com) – Unofficial, closed-source third-party Telegram client for iPhone with two-level Saved Messages folders, NAS storage over WebDAV or SMB, and group spam filtering.
  * [Apps Father](https://apps-father.com) – AI no-code builder that turns a plain-text description into a full Telegram Mini App with built-in Telegram Stars and TON payments.
+ * [Arcwlab Telegram Chat ID Finder](https://arcwlab.com/tools/telegram-chat-id/) – Browser page that turns a message link into a chat ID without a bot and checks why an ID returns "chat not found".
  * [AWBotHub](https://github.com/AWdress/AWBotHub) – Self-hosted Telegram automation platform with multi-account support and plugins.
  * [BanOnExit](https://github.com/BotMaven/BanOnExit) – Automatically ban users who join and leave your Telegram groups or channels within a configurable time frame
  * [Bento](https://github.com/invrnt/bento) – Encrypts photos and files on your device and backs them up to private channels in your own Telegram account (Windows, macOS, Linux, Android).
