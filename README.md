@@ -551,6 +551,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [12happy](https://www.12hpy.com/) – Uptime monitoring and status pages that send alerts to a Telegram chat, email or Slack.
  * [AppStruct](https://appstruct.ai/telegram-mini-app-builder) – Visual builder for creating web apps and publishing them as Telegram Mini Apps, with mobile and desktop targets.
  * [Automata](https://github.com/ju-li/automata-mcp) – Self-hosted MCP server that lets AI agents read, search and send messages in the Telegram chats you pick.
+ * [BridgeWire](https://www.bridgewire.cloud/) – Hosted service that forwards messages between Telegram and WhatsApp with keyword and media filters.
  * [Cedric](https://meet-cedric.com) – AI teammate for Telegram, Slack and Discord groups (@meet_cedric_bot) who remembers what the team decided and does the follow-up work in connected apps.
  * [Echoly](https://echoly.2cstudio.app/telegram-scheduler) – Schedules posts to Telegram channels and other social platforms, with an approval queue and an MCP server for AI agents.
  * [feedwire](https://github.com/arynull/feedwire) – Open-source, stdlib-only Python CLI that forwards new RSS/Atom items to Telegram and Discord, with deduplication so nothing posts twice.
