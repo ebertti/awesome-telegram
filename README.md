@@ -484,6 +484,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Segova Agent](https://github.com/dmitriysegov/segova-agent) – Self-hosted bot that edits a Vite website with an LLM and deploys the changes after you approve.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
  * [SocialTracker](https://github.com/morgunovtech/social-tracker-bot) – Self-hosted bot that tracks your social media audience and warns about account hijack signs.
+ * [Sofagram](https://sofagram.github.io) – Unofficial Telegram client for Android TV, Google TV and Fire TV that plays videos from your chats with the TV remote.
  * [Summarix](https://github.com/AndreySukhanov/summarix-telegram) – Self-hosted bot that reads the channels you follow and sends one daily AI digest with links to every post.
  * [SVG to TGS](https://svgtotgs.com) – Browser-based SVG animation editor and TGS exporter for Telegram animated stickers and custom emoji.
  * [TeleBotBuilder](https://telebotbuilder.com) – No-code visual builder for Telegram bots on web and Android, with an AI builder, templates, broadcasts, live chat and Telegram Stars payments.
