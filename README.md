@@ -57,6 +57,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@autocat_sol_ai_bot](https://t.me/autocat_sol_ai_bot) – Checks Solana tokens in chats and groups, with liquidity, holders and a RugCheck risk score.
 * [@autoinvoicerobot](https://t.me/autoinvoicerobot?start=aw_ebertti) – Generate PDF invoices, acts of completed work and USDT/USDC payment invoices with QR code (RU/EN).
 * [@AwakariBit](https://t.me/AwakariBot) – [Open Source](https://github.com/awakari/bot-telegram) bot for reading the real-time search results from various sources.
+* [@baisha_ai](https://t.me/baisha_ai?start=r_6-Yzb11KOTw) – Offers a free daily tarot draw in Russian, with three face-down cards to choose from and an interpretation of the one you pick.
 * [@BaliAfishaBot](https://t.me/BaliAfishaBot) – Free Bali events guide in English and Russian: filter by area, date and topic, get reminders and subscribe to a calendar (.ics).
 * [@base64hubbot](https://t.me/base64hubbot) – Encodes and decodes Base64 in private chats, in groups and inline, including files, URL-safe Base64 and data URIs.
 * [@beefyguard_bot](https://t.me/beefyguard_bot) – Anti-impersonation bot for crypto/Web3 groups.
