@@ -447,6 +447,7 @@ Challenge your friends in MULTIPLAYER mode!
 
 ## Tools
 
+ * [2ixgram](https://nwmms8609-dot.github.io/zixgram/) – Unofficial Android Telegram client with a liquid-glass interface, download manager and AI chat summaries.
  * [AdminHub](https://adminhub.tools) – No-code platform that turns a Telegram channel into a business: Mini App storefront, paid subscriptions, courses and AI customer support.
  * [Adsun](https://adsun.io) – Ad network for Telegram Mini Apps, bots and channels: rewarded, interstitial and task ads with a JavaScript SDK and USDT payouts ([examples](https://github.com/Adsuner/adsun-telegram-sdk)).
  * [AgedSocials Telegram Account Age Checker](https://agedsocials.com/telegram-account-age-checker/) – Free web tool that estimates when a Telegram account was created from its numeric user ID, with no login.
