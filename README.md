@@ -532,6 +532,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [Web Monitor Alert Bot](https://github.com/ErnestKostevich/web-monitor-alert-bot) – Self-hosted aiogram v3 and SQLite Telegram bot for monitoring web pages, JSON prices, and RSS feeds with instant alerts.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
+ * [GiftSniper API](https://giftsniper.com/api/telegram-gifts-api?lang=en) – Paid API for Telegram gift market data: floors, listings, offers and sales history from Portals, MRKT, the Telegram market, Fragment and Getgems, with a Python client and an MCP server.
 
 ## Multi-platform Tools
 
