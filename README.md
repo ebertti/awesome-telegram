@@ -509,6 +509,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Sofagram](https://sofagram.github.io) – Unofficial Telegram client for Android TV, Google TV and Fire TV that plays videos from your chats with the TV remote.
  * [Summarix](https://github.com/AndreySukhanov/summarix-telegram) – Self-hosted bot that reads the channels you follow and sends one daily AI digest with links to every post.
  * [SVG to TGS](https://svgtotgs.com) – Browser-based SVG animation editor and TGS exporter for Telegram animated stickers and custom emoji.
+ * [Tapply](https://tapply.pro/telegram-mini-app-builder/) – No-code Telegram Mini App builder with editable templates for bookings, catalogs, and lead forms.
  * [TeleBotBuilder](https://telebotbuilder.com) – No-code visual builder for Telegram bots on web and Android, with an AI builder, templates, broadcasts, live chat and Telegram Stars payments.
  * [Telebrief](https://github.com/belaytzev/Telebrief) – Self-hosted daily AI digests of your Telegram channels and groups delivered by your own bot, with OpenAI, Anthropic or local Ollama and an MCP endpoint for AI agents.
  * [TeleCrow](https://telecrow.com) – No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery.
