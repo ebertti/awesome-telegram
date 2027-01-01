@@ -591,7 +591,8 @@ Challenge your friends in MULTIPLAYER mode!
  * [Rizamo](https://rizamo.com/channels/telegram) – Hosted MCP server and REST API that lets AI agents publish and schedule posts in Telegram channels and other social networks.
  * [Solana Token Rug Monitor](https://github.com/adityawirawan002/solana-token-rug-monitor) – Open-source Python monitor that sends Telegram and Discord alerts for Solana token liquidity drops and authority changes.
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
- * [Tivrin Job Alerts Bot](https://github.com/Tivrin/tivrin-job-alerts-bot) – Open-source, zero-dependency bot for Telegram, Discord, Slack, and webhooks that posts direct-employer job alerts from public RSS/JSON feeds and Streamable HTTP MCP.
+ * [Switchboard](https://useswitchboard.chat) – [Open Source](https://github.com/useswitchboard/switchboard) Bring every agent you use — like Claude, ChatGPT, GrokBot and Muse — to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
+* [Tivrin Job Alerts Bot](https://github.com/Tivrin/tivrin-job-alerts-bot) – Open-source, zero-dependency bot for Telegram, Discord, Slack, and webhooks that posts direct-employer job alerts from public RSS/JSON feeds and Streamable HTTP MCP.
  * [write-like-me](https://github.com/schmidtjanphilipp96-lang/write-like-me) – Open-source Claude Code plugin that learns how you text from your own Telegram or WhatsApp chat export and drafts messages in your voice, with a blind test against your real replies.
 
 ## Skills
