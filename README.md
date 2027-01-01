@@ -111,6 +111,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@FocusTimerProBot](https://t.me/FocusTimerProBot?start=awesome) – A focus timer with an end message and break, solo by DM or together in a group.
 * [@foliore_bot](https://t.me/foliore_bot) – After-purchase assistant for Dubai property owners that sorts developer, DEWA and Ejari mail by unit and sends alerts when action is needed ([website](https://folio.uaeproperty.vip/)).
 * [@Forbesbot](https://telegram.me/Forbesbot) – Official Forbes business news bot.
+* [Forwarder Telegram bot](https://github.com/Mqtth3w/Forwarder-Telegram-bot) – Bot that lets people contact you anonymously and saves their data and messages.
 * [@freewavevpn_support_bot](https://t.me/freewavevpn_support_bot) – VPN service with WireGuard, AmneziaWG and VLESS that you buy and set up right in Telegram.
 * [@freezecheck_bot](https://t.me/freezecheck_bot) – Checks a TRON USDT (TRC-20) wallet for AML risk and Tether freeze risk: source of funds, Tether blacklist status and look-alike addresses, free.
 * [@fStikBot](https://t.me/fStikBot) – [Open Source](https://github.com/LyoSU/fStikBot) Creates, copies and edits sticker, emoji and video packs, with inline search across a public catalog.
