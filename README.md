@@ -350,6 +350,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@BotSupport](https://telegram.me/botsupport) – Official bot for platform support.
 * [Deployka](https://deployka.dev/en/telegram-bot-hosting) – Managed hosting for Telegram bots built from a ZIP or GitHub repo.
 * [FlowCastle](https://flowcastle.ai) – Visual flow builder for creating and managing Telegram bots, with an MCP server for AI agents.
+* [heli-examples / telegram-bot](https://github.com/Solentica/heli-examples/tree/main/telegram-bot) – Python Telegram bot template with OpenAI-compatible LLM integration.
 * [LivePair Bots](https://github.com/livepairai/livepair-bots) – Zero-dependency Node templates for AI image/video generation bots on Telegram, Discord, and n8n.
 * [Livops](https://livops.dev/en/hosting/telegram-bot) – Hosting for Telegram bots deployed from a GitHub repo or Docker image.
 * [MOTSELL Telegram VPS example](https://github.com/motsell/motsell-telegram-bot-vps) – Minimal standard-library Python polling bot with a systemd service, persistent update offset, and mocked restart tests.
