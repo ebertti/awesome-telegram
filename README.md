@@ -568,6 +568,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [Web Monitor Alert Bot](https://github.com/ErnestKostevich/web-monitor-alert-bot) – Self-hosted aiogram v3 and SQLite Telegram bot for monitoring web pages, JSON prices, and RSS feeds with instant alerts.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
+ * [tgline](https://github.com/Fogerqwak/tgline) – Command-line client for your own Telegram account, made for AI agents and scripts, with JSON output, silent reading without read receipts and a read-only lock that blocks sending.
 
 ## Multi-platform Tools
 
