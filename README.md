@@ -180,6 +180,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@PidpysnykBot](https://t.me/PidpysnykBot?start=dir_awesometg) – Ukrainian news that matters to you: pick topics and how many posts a day, and the bot sends the most important ones.
 * [PlanDiary](https://t.me/plandiarybot) – Free reminders, calendar and a private encrypted diary bot.
 * [@Plasma_gpt_ai_bot](https://t.me/plasma_gpt_ai_bot) – AI Telegram bot with access to the latest chatGPT (v4.x) and Midjourney (v.5.x). It can generate AI Images, Text, parse website data, accept voice messages, and much more. It can work in public/private groups for free.
+* [@pobrazilski_bot](https://t.me/pobrazilski_bot?start=src_github) – Brazilian Portuguese course for Russian speakers: a Mini App with 35 voiced everyday situations, three of them free.
 * [@podcastly_bot](https://t.me/podcastly_bot) – Find new podcasts, deliver notification on new episods.
 * [Product Expiry Bot](https://github.com/Mazonia/product-expiry-bot) – AI-powered Telegram bot tracking grocery expirations, medication schedules, recurring bills, and warranty renewals with automated alerts.
 * [@prostovpnrubot](https://t.me/prostovpnrubot?start=v1_p5_awetg) – VPN subscription for the Happ app issued right in Telegram.
