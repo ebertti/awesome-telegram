@@ -112,7 +112,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@freezecheck_bot](https://t.me/freezecheck_bot) – Checks a TRON USDT (TRC-20) wallet for AML risk and Tether freeze risk: source of funds, Tether blacklist status and look-alike addresses, free.
 * [@fStikBot](https://t.me/fStikBot) – [Open Source](https://github.com/LyoSU/fStikBot) Creates, copies and edits sticker, emoji and video packs, with inline search across a public catalog.
 * [@get_text_out_bot](https://t.me/get_text_out_bot) – [ImgTxtApp](https://imgtxtapp.laviolab.com/) bot that extracts editable text from photos, screenshots, documents and Instagram carousels.
-* [@GiftRateApp](https://t.me/GiftRateApp?start=src_ebertti_awesome_telegram) – Instant alerts when a Telegram collectible gift is listed well below like-for-like market price; 24-hour free trial.
+* [@GiftRateApp](https://t.me/GiftRateApp?start=src_github-ebertti) – Sends instant alerts when a Telegram gift or username is listed well below its like-for-like market price, showing the market price, deal price, and a direct buy button.
 * [@github_gist_bot](https://t.me/github_gist_bot) – Bot uploads text and documents to GitHub Gist.
 * [@GithubMnager_Bot](https://t.me/GithubMnager_Bot) – Uploads a zip to a GitHub repo, or downloads any repo you have authorized access to (public or private) with a custom branch choice.
 * [@GrabbitOfficialBot](https://t.me/GrabbitOfficialBot) – Downloader bot for public Instagram, X and TikTok videos and photos without watermarks.
