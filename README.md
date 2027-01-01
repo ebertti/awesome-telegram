@@ -163,6 +163,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [NoCheck](https://t.me/nocheckapp_bot?startapp=s_awesome) – Keeps the maintenance log of cars, motorcycles and boats and reminds you in the chat when a service is due, with a Mini App.
 * [@NoSaveChatBot](https://t.me/NoSaveChatBot?start=awesome) – Opens a WhatsApp or Telegram chat by phone number without saving the contact.
 * [@nosticker_bot](https://t.me/nosticker_bot) – Removes any sticker posted to the group
+* [@noteddeals_bot](https://t.me/noteddeals_bot?start=ad_awesometg) – Free US deal alerts (20%+ off) by category, keyword (`/watch`), product drop watch, or price cap (`/max`), with daily digest (`/daily`), quiet nights, and posted price lookup ([noteddeals.com](https://noteddeals.com/alerts)).
 * [@NudgeRemindBot](https://t.me/NudgeRemindBot?start=awesome) – Sets reminders using six time input formats. Free tier, one-time 150 Stars Pro upgrade, Mini App included.
 * [@NXTLeSIMBot](https://t.me/NXTLeSIMBot) – Official NXTL bot for buying travel data eSIMs for 180+ countries, topping up, checking usage and managing eSIMs.
 * [@NyriaAlertsBot](https://t.me/NyriaAlertsBot) – Places the trade alerts posted in your Telegram group or channel as orders in your own broker account.
