@@ -163,6 +163,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@NoSaveChatBot](https://t.me/NoSaveChatBot?start=awesome) – Opens a WhatsApp or Telegram chat by phone number without saving the contact.
 * [@nosticker_bot](https://t.me/nosticker_bot) – Removes any sticker posted to the group
 * [@NudgeRemindBot](https://t.me/NudgeRemindBot?start=awesome) – Sets reminders using six time input formats. Free tier, one-time 150 Stars Pro upgrade, Mini App included.
+* [@NXTLeSIMBot](https://t.me/NXTLeSIMBot) – Official NXTL bot for buying travel data eSIMs for 180+ countries, topping up, checking usage and managing eSIMs.
 * [@NyriaAlertsBot](https://t.me/NyriaAlertsBot) – Places the trade alerts posted in your Telegram group or channel as orders in your own broker account.
 * [@OmniGest_bot](https://t.me/OmniGest_bot) – Free all-in-one Telegram group management bot with anti-spam, captcha, AI moderation, custom commands, welcome messages, and a web dashboard.
 * [@OneTapMailBot](https://t.me/OneTapMailBot?start=awesome) – Disposable email address in one tap, with incoming letters shown right in the chat.
