@@ -206,6 +206,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [ShopSavvy](https://github.com/shopsavvy/telegram-shopsavvy-bot) – Open-source, self-hosted bot for product search, price comparison across retailers, and trending deal discovery.
 * [@signalcheckerhq_bot](https://t.me/signalcheckerhq_bot?start=awesome) – Replays crypto signal calls on real exchange prices to show whether the entry, target or stop hit first.
 * [@SignalDigest_Bot](https://t.me/SignalDigest_Bot) – AI-curated daily news digest for Telegram. Pick your topics (AI, tech, markets, crypto, world news) and receive 5–10 curated stories with source citations every day. Free tier: 3 stories/day. Paid: $5/month.
+* [@snaplate_bot](https://t.me/snaplate_bot) – Translates the text in photos, screenshots and PDFs into 80+ languages and replies with plain text.
 * [@SnapPlateBot](https://t.me/SnapPlateBot) – AI calorie counter: send a food photo, get calories & macros in 5 seconds.
 * [@SolanaRugCheckerBot](https://t.me/SolanaRugCheckerBot) – Checks Solana tokens for rug-pull risk in DMs and groups with a SAFE / CAUTION / DANGER verdict.
 * [@SpeechToTextFreeBot](https://t.me/SpeechToTextFreeBot) – Free bot that turns voice messages, video notes, audio and video files into text.
