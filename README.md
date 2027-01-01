@@ -479,6 +479,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Quill](https://github.com/shinycake/quill) – Unofficial, open-source Telegram desktop client for macOS, Windows and Linux, written in Rust with TDLib and a GPU-drawn interface (beta).
  * [RAMIZ Telegram Chat ID Finder](https://ramizugc.com/en/telegram-chat-id) – Browser page that finds the chat ID and topic ID of your bot's chats.
  * [rtg](https://github.com/bercly0b/rtg) – Fast, vim-like Telegram TUI client written in Rust, built on TDLib.
+ * [ScrapingRabbit Telegram Channel Viewer](https://scrapingrabbit.com/free-tools/telegram-channel-viewer) – Web tool that shows a public channel's subscriber count and newest posts without the app or an account, with CSV export.
  * [Segova Agent](https://github.com/dmitriysegov/segova-agent) – Self-hosted bot that edits a Vite website with an LLM and deploys the changes after you approve.
  * [shell2telegram](https://github.com/msoap/shell2telegram) – Telegram bot constructor from command-line.
  * [SocialTracker](https://github.com/morgunovtech/social-tracker-bot) – Self-hosted bot that tracks your social media audience and warns about account hijack signs.
