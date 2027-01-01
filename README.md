@@ -253,6 +253,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@vid_download_robot](https://t.me/vid_download_robot) – Download videos from YouTube, VK Video, Instagram, TikTok, Likee, and 1,800+ platforms completely free of charge.
 * [@VideoToMp3SoundBot](https://t.me/VideoToMp3SoundBot?start=awesome) – Turns a video, voice message or song into an MP3, with a Mini App to trim and edit it.
 * [@vidhubx_bot](https://t.me/vidhubx_bot?start=src_gh_ebertti) – Video downloader that sends back the video or just the audio from links on YouTube, TikTok, Instagram, X and other sites.
+* [@visualmade_ai](https://t.me/visualmade_ai) – Generate images and videos in Telegram with per-run pricing and a balance shared with the [VisualMade studio](https://visualmade.ai/telegram-bot).
 * [@vocara_ai_bot](https://t.me/vocara_ai_bot?start=awesome) – Text to speech bot with 18,000+ AI voices in 95 languages that replies with an MP3.
 * [@voice_translator_bot](https://t.me/voice_translator_bot) – bot for translating voice messages into other languages (speech-to-speech).
 * [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) bot that turns voice messages and audio files into text, in private chats and in groups.
