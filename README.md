@@ -354,6 +354,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [Telegram AI Bot RU/KZ Starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter) – Open-source aiogram 3 starter bot for AI chat with Russian and Kazakh UI.
 * [Telegram Bot UI](https://github.com/hlibsuslov/telegram-bot-ui) – Agent skill for Claude Code, Codex, Cursor and other coding agents that designs bot messages, keyboards, buttons, navigation and streaming AI replies, updated with every new Bot API release.
 * [Telegram Mini App Offerwall](https://github.com/moonetix/telegram-mini-app-offerwall) – Node.js Mini App server that validates initData, signs Moonetix offerwall links and credits coins from verified postbacks, with no npm dependencies.
+* [Telegram Mini App Template](https://github.com/LNX-USER/telegram-mini-app-template) – Django, React and aiogram 3 starter with a demo shop, card, Stars and TON payments, and a local Telegram emulator that needs no bot token.
 * [Telegram Shop Bot](https://github.com/oropay-app/telegram-shop-bot) – Open-source aiogram 3 shop bot with SQLite, a catalog, automatic delivery and in-chat admin, paid in Telegram Stars or crypto through OroPay.
 * [Telegram Stars Bot Boilerplate](https://github.com/kraiwen23/telegram-stars-bot-boilerplate) – Zero-dependency Cloudflare Workers + D1 template for a bot that sells subscriptions for Telegram Stars: invoices, pre-checkout checks, idempotent crediting and refunds.
 * [telegym](https://github.com/kolomiichenko/telegym) – Load-test any Telegram bot with a drop-in Bot API mock and k6 virtual users.
