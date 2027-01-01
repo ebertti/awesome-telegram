@@ -588,6 +588,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [LurkAPI](https://lurkapi.com/docs/telegram) – REST API and MCP server that returns a public Telegram channel's profile, latest posts or a single post as JSON, with exact subscriber counts, views, media and reactions, without a Telegram account.
  * [OneTag](https://github.com/fengyiqicoder/onetag) – Open-source bot that lets people in a Telegram group or a Discord or Slack channel ask questions and get answers from a Claude Code session running on the owner's machine.
  * [PostWharf](https://postwharf.com) – Cross-posting tool that publishes to Telegram channels and groups through your own bot and to other social networks.
+ * [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) – Finds working proxies for Telegram and lets you use them right away.
  * [Rizamo](https://rizamo.com/channels/telegram) – Hosted MCP server and REST API that lets AI agents publish and schedule posts in Telegram channels and other social networks.
  * [Solana Token Rug Monitor](https://github.com/adityawirawan002/solana-token-rug-monitor) – Open-source Python monitor that sends Telegram and Discord alerts for Solana token liquidity drops and authority changes.
  * [Switch](https://docs.switchagents.ai/switch-rooms/deploy/messaging-apps/telegram) – Self-hosted server that runs AI coding agents such as Claude Code, Codex and Cursor as members of Telegram groups and channels, and of Slack, Microsoft Teams, Discord and Mattermost channels.
