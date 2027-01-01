@@ -163,6 +163,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [OpenClaw](https://github.com/openclaw/openclaw) – Self-hosted AI assistant that connects Claude to Telegram (and 7 other channels) from a single deployment. Supports hooks, plugins, and tools. Telegram setup: https://clawdbot.blog/channels/telegram/
 * [OpenWrt Telegram Bot](https://github.com/5H4K1L/OpenWrt-Telegram-Bot) – Controls an OpenWrt/ImmortalWrt router from Telegram.
 * [@OroPayBot](https://t.me/OroPayBot?start=src_gh_ebertti) – Crypto wallet and payments for small shops, with invoice links, webhooks and an API for bots (EN/RU).
+* [Paperboy](https://github.com/mmd-kad/PaperBoy) – Open-source, self-hosted bot that searches arXiv and Crossref for new papers matching your keywords.
 * [Paperless Telegram Bot](https://github.com/GeiserX/paperless-telegram-bot) – Manage Paperless-NGX documents entirely through Telegram — upload files, search by content, organize metadata, review your inbox, and download documents.
 * [@PartyPackProBot](https://t.me/PartyPackProBot?start=awesome) – Truth/dare/would-you-rather/never-have-I-ever prompts with no-repeat rounds.
 * [PC Remote Sentinel](https://github.com/Mazonia/pc-controller-bot) – Open-source Telegram bot for Windows PC remote control, diagnostics, screen recording, webcam surveillance, TTS, and process management.
