@@ -640,6 +640,7 @@ _waiting_
 * [linuxgram](https://telegram.me/linuxgram) – News and information from linux world.
 * [LupaDeals Promo](https://t.me/lupadeals) – Deals, coupons and pricing errors from Brazilian online stores, in Portuguese.
 * [Market Signal UA](https://t.me/marketsignalua) – Daily Ukrainian-language crypto market digest: Fear & Greed index plus a few curated signals, no financial-advice claims.
+* [NexusAI](https://t.me/wzrjjl) – Chinese channel with verified ChatGPT & Claude subscription prices, AI free-tier quota expiry alerts and payment troubleshooting.
 * [Opensource Findings](https://t.me/opensource_findings) – Links and concise reviews on open-source tools, news, and talks about language-design, trends and fundamentals.
 * [Python + AI Channel](https://t.me/pythontrendingweekly) – A Chinese-language channel curating Python and AI articles, open-source projects, tools, podcasts and trending topics.
 * [Quark Pan Learning Hub](https://t.me/kuake0007) – Curated open learning resources, study guides, e-books, and developer toolkits shared via Quark Netdisk.
