@@ -252,6 +252,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@vocara_ai_bot](https://t.me/vocara_ai_bot?start=awesome) – Text to speech bot with 18,000+ AI voices in 95 languages that replies with an MP3.
 * [@voice_translator_bot](https://t.me/voice_translator_bot) – bot for translating voice messages into other languages (speech-to-speech).
 * [@voicybot](https://t.me/voicybot) – [Open Source](https://github.com/backmeupplz/voicy) bot that turns voice messages and audio files into text, in private chats and in groups.
+* [@vpnsaul_bot](https://t.me/vpnsaul_bot) – Manage a Saul VPN subscription for up to five devices using VLESS.
 * [@w3radar_bot](https://t.me/w3radar_bot) – Free valuation of any Telegram gift or username from public Fragment data, with floor-price alerts.
 * [@WalletBellBot](https://t.me/WalletBellBot) – Messages you when a Solana wallet buys, sells or swaps a token, and imports wallet lists from other trackers.
 * [@WalletWatcherAlertsBot](https://t.me/WalletWatcherAlertsBot) – Sends you a Telegram message whenever a crypto wallet you watch receives or sends funds.
