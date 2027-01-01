@@ -639,6 +639,7 @@ _waiting_
 * [salvadordali1](https://telegram.me/salvadordali1) – Great artists, Great works daily update.
 * [sgexpo](https://telegram.me/sgexpo) – Daily update of Singapore expo events.
 * [startupjobs](https://telegram.me/startupjobs) – Job listing from startups.
+* [Tech Circle Lynx](https://t.me/Lx_groups) – Chinese AI and tech news channel with model launch updates and daily digests.
 * [The Devs](https://t.me/thedevs) – The Devs community on Telegram.
 * [travelpics](https://telegram.me/travelpics) – Best photos from all over the world.
 * [WorldChannels](https://telegram.me/WorldChannels) – World catalog of Telegram Channels and Bots.
