@@ -527,7 +527,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [TMPlayer](https://github.com/dracu-lah/TMPlayer) – Unofficial open source video player for Android TV, phones, Windows and Linux that streams the videos in your Telegram chats while they download.
  * [TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot) – Self-hosted bot that watches your website's uptime, TLS certificate and visibility to search engines and AI assistants, and explains each problem in plain words.
  * [TON Stories](https://tonstories.com/) – Marketplace where advertisers book sponsored Telegram Stories with creators and track clicks for each placement.
- * [TPcopier](https://tpcopier.com/) – Paid web app that copies the trade signals of the Telegram channels you follow to your MetaTrader 4 and 5 accounts in the cloud, with a 2-day trial.
+ * [TPcopier](https://tpcopier.com/) – Web app that copies trade signals from Telegram channels to MetaTrader 4 and 5 accounts.
  * [trip2g](https://trip2g.com) – [Open Source](https://github.com/trip2g/trip2g) Self-hosted publisher that turns Obsidian notes into posts for Telegram channels and a website at the same time.
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
