@@ -665,6 +665,7 @@ _waiting_
 * [Python + AI Channel](https://t.me/pythontrendingweekly) – A Chinese-language channel curating Python and AI articles, open-source projects, tools, podcasts and trending topics.
 * [Quark Pan Learning Hub](https://t.me/kuake0007) – Curated open learning resources, study guides, e-books, and developer toolkits shared via Quark Netdisk.
 * [Raycast New Extensions](https://t.me/raycast_new_extensions) – Automated feed with recently added extensions from the Raycast Store
+* [Remote Jobs Worldwide](https://t.me/actuallyremote) – Remote jobs open to people in any country, each checked for where it lets you work from.
 * [salvadordali1](https://telegram.me/salvadordali1) – Great artists, Great works daily update.
 * [sgexpo](https://telegram.me/sgexpo) – Daily update of Singapore expo events.
 * [startupjobs](https://telegram.me/startupjobs) – Job listing from startups.
