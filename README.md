@@ -522,6 +522,7 @@ Challenge your friends in MULTIPLAYER mode!
  * [Telebrief](https://github.com/belaytzev/Telebrief) – Self-hosted daily AI digests of your Telegram channels and groups delivered by your own bot, with OpenAI, Anthropic or local Ollama and an MCP endpoint for AI agents.
  * [TeleCrow](https://telecrow.com) – No-code builder for Telegram shop, paid channel, giveaway and support bots, with Telegram Stars payments and automatic file delivery.
  * [Telegram Ads MCP](https://github.com/furkankoykiran/telegram-ads-mcp) – Open-source MCP server for the official Telegram Ads API: manage accounts, ads, budgets, stats, audiences, pixels and targeting from AI agents, with read-only defaults and confirmation gates.
+ * [Telegram Channel Monitor](https://apify.com/ax_dev/telegram-channel-monitor) – Apify actor that watches public Telegram channels for keywords.
  * [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) – Apify actor that exports posts, views, reactions and media from public Telegram channels to JSON without a Telegram account, using the public t.me/s/ preview.
  * [Telegram Chat ID Finder](https://www.fwrdsms.com/tools/telegram-chat-id) – Free browser page that lists the chats that messaged your bot, with each chat ID, by calling getUpdates straight from your browser.
  * [Telegram Client API Swagger](https://fedorabakumets.github.io/mtproto-swagger/index-en.html) – Interactive MTProto method reference with in-browser requests and OpenAPI JSON in 15 languages.
