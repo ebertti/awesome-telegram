@@ -201,6 +201,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@SaveContent_resRoBot](https://t.me/SaveContent_resRoBot) – Saves posts and stories from channels that restrict saving, and keeps deleted, edited and view-once messages through Chat Automation.
 * [SaveMateKSA](https://t.me/savemateksabot) – Arabic shopping assistant that searches Amazon and AliExpress by product name or link and compares relevant offers.
 * [@scoutr_ai_bot](https://t.me/scoutr_ai_bot) – Real-time apartment listing alerts in Israel from Yad2, Madlan, and Facebook groups. Free.
+* [Sea Lantern (@ArcadeNaoBot)](https://t.me/ArcadeNaoBot?startapp) – Write a name and get its own lantern over a night sea, with the name spelled in real stars, to keep as a wallpaper or send as a gift. Free.
 * [@selfmailbot](https://t.me/selfmailbot) — Forwards all messages to your inbox. For GTD geeks.
 * [@seotoolsbest_bot](https://t.me/seotoolsbest_bot?start=src-awesome) – Curated directory of 180+ SEO and webmaster tools in 21 categories (keywords, rank tracking, site audit, links, indexing) with search and a Mini App.
 * [Shopping List](https://t.me/SmartShoppingListBot) – AI-powered Telegram bot for shopping lists where users can add items by text or voice in free form, closed-source, supports 10 languages.
