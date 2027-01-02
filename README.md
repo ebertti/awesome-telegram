@@ -273,6 +273,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@Ya_Disk_Bot](https://t.me/Ya_Disk_Bot) – Integration of Yandex.Disk. This bot can upload different files (photos, video, audio, etc.) to Yandex.Disk (cloud storage).
 * [@yekpremium_bot](https://t.me/yekpremium_bot) – Buy Telegram Premium and Telegram Stars with Iranian bank cards in Persian, delivered as a gift to your username without sharing a login code.
 * [@Ygift_bot](https://t.me/Ygift_bot) – Telegram collectible gift valuation, floor prices across markets, portfolio tracking, and live price analytics ([giftcheckertg.com](https://giftcheckertg.com)).
+* [Your Star (@gab44_astro_bot)](https://t.me/gab44_astro_bot?startapp) – Enter a birth date and see the star whose light set out that day, with the date it reaches you. Free, in English, French and Arabic.
 * [@YourAriaBot](https://t.me/YourAriaBot) – Premium AI personal assistant with personality. Warm, sharp, and playful. 20 free msgs, 300 Stars/mo (~\$3). Privacy-first (RAM-only conversations).
 * [@zodiac_bot](https://telegram.me/zodiac_bot) – Bot shows your horoscope.
 * [@ZorgeDeal_Bot](https://t.me/ZorgeDeal_Bot?start=cat_awesometelegram) – Shows messages your Telegram contacts delete or edit, starting from the moment you connect it via Business chatbots.
