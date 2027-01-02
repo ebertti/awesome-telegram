@@ -340,6 +340,7 @@ Challenge your friends in MULTIPLAYER mode!
 * [@TrueMafiaBot](https://t.me/TrueMafiaBot) – Play Mafia in Telegram groups.
 * [@TruthDareFriendsBot](https://t.me/TruthDareFriendsBot) – Truth or Dare for your own group chat, with each truth or dare sent to the chosen player by private message.
 * [@unobot](https://telegram.me/unobot) – UNO Bot.
+* [Volimbo (@VolimboBot)](https://t.me/VolimboBot?startapp=from-ebertti) – Free games and small toys to send to a friend: peel an orange, scrub a burnt pan or brush a cat, plus XO duels, ludo and sudoku, in 14 languages.
 * [@Whoknowsmebestbot](https://t.me/Whoknowsmebestbot?start=src_github) – Who Knows Me Best: create a quiz about yourself and find out which friends and family know you best, in 10 languages.
 * [Zeno Craft Arcade 3D](https://zeno-arcade-tma.pages.dev/) – Telegram Mini App arcade with 36 handcrafted 3D mini games.
 
