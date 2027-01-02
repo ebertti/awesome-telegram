@@ -77,6 +77,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@Cashgamebot](https://telegram.me/Cashgamebot) – First ever online casino in telegram bot.
 * [Catallaxy Telegram Bot](https://t.me/catallaxy_bot) – Telegram marketplace for digital goods on the TON blockchain.
 * [CazaSpamBot](https://github.com/yonaesp/CazaSpamBot-Telegram) – Open-source, self-hosted anti-spam bot for groups with OCR and author-profile checks, in English and Spanish.
+* [@ChatAlertLeadsBot](https://t.me/ChatAlertLeadsBot?start=seo_en) – Real-time service lead alerts from 62,000+ Telegram chats by niche and region, with automatic translation of mostly Russian-speaking requests ([chatalert.cc](https://chatalert.cc/en/leads/)).
 * [@ChatXrayBot](https://t.me/ChatXrayBot?start=awesome) – Analyzes exported WhatsApp or Telegram chats for relationship type, reply stats and manipulation signs.
 * [@comstatbot](https://telegram.me/comstatbot) – I gather chats stats, visualize them and help you to engage your community.
 * [@copyhypefamilybot](https://t.me/copyhypefamilybot) – Mini App to copy active Hyperliquid traders in one tap or trade solo, from a non-custodial wallet you control, with no exchange API keys.
