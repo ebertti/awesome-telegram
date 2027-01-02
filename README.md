@@ -131,6 +131,7 @@ Join our supergroup on Telegram: [![@awesometelegram](https://img.shields.io/bad
 * [@IcebreakerDailyBot](https://t.me/IcebreakerDailyBot?start=awesome) – One conversation-starter a day, posted to the group automatically.
 * [@IgGramBot](https://t.me/IgGramBot?start=invite_github) – IgGramBot is a bot that helps you download Instagram videos, photos, IGTV, Reels, Stories & Highlights Instagram from Telegram.
 * [@image_to_text_free_bot](https://t.me/image_to_text_free_bot?start=awesome) – OCR bot: photo, screenshot, scan or PDF to editable text with formatting kept; summary on request, export to TXT/DOCX/PDF.
+* [@ImmerWiederholenBot](https://t.me/ImmerWiederholenBot) – German grammar practice with multiple-choice questions, spaced repetition and explanations in English, Russian, Turkish and Arabic ([website](https://immer-wiederholen.com/en/)).
 * [@InstantCoreBot](https://t.me/InstantCoreBot) – Storefront bot for buying digital subscriptions to AI, developer, VPN and media services with crypto.
 * [@InviteMemberBot](https://t.me/InviteMemberBot) – membership bot platform for paid Telegram channels and groups
 * [@islibertyBot](https://t.me/islibertyBot) – Mini App to watch YouTube, VK Video, Rutube and live TV together with friends in sync, with a room chat and no sign-up.
