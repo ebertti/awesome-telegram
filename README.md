@@ -527,12 +527,12 @@ Challenge your friends in MULTIPLAYER mode!
  * [TMPlayer](https://github.com/dracu-lah/TMPlayer) – Unofficial open source video player for Android TV, phones, Windows and Linux that streams the videos in your Telegram chats while they download.
  * [TofsDevOps](https://github.com/morgunovtech/Tofs_DevOps_bot) – Self-hosted bot that watches your website's uptime, TLS certificate and visibility to search engines and AI assistants, and explains each problem in plain words.
  * [TON Stories](https://tonstories.com/) – Marketplace where advertisers book sponsored Telegram Stories with creators and track clicks for each placement.
+ * [Treehouse](https://treehouse.im/en) – Turns a Telegram channel, group or bot into a small website.
  * [trip2g](https://trip2g.com) – [Open Source](https://github.com/trip2g/trip2g) Self-hosted publisher that turns Obsidian notes into posts for Telegram channels and a website at the same time.
  * [Untether](https://github.com/littlebearapps/untether) – Self-hosted bot bridging AI coding agents to Telegram with inline keyboards, voice transcription, real-time streaming, and file transfer.
  * [VideoDownloaderBot](https://github.com/Avazbek22/VideoDownloaderBot) – Self-hosted Telegram bot for receiving supported media as video, original files, or MP3.
  * [Web Monitor Alert Bot](https://github.com/ErnestKostevich/web-monitor-alert-bot) – Self-hosted aiogram v3 and SQLite Telegram bot for monitoring web pages, JSON prices, and RSS feeds with instant alerts.
  * [WireCat Telegram CLI](https://github.com/WireCatLabs/tg-cli) – Command-line client and MCP server for your own Telegram account and bots, with your whole history searchable offline by you or an AI agent.
- * [Treehouse](https://treehouse.im/en) – Turns a Telegram channel, group or bot into a small website at name.treehouse.im, set up in a bot and free from 100 members.
 
 ## Multi-platform Tools
 
